@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T06:05:58.385869+00:00",
-  "total": 4673,
+  "generated_at": "2026-11-29T05:25:05.532753+00:00",
+  "total": 4674,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -349,6 +349,49 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "43104920",
+      "title": "Restoration of sinus rhythm after mitral valve plasty with concomitant left atrial appendage excision in four small-breed dogs with myxomatous mitral valve disease and atrial fibrillation: a case series.",
+      "authors_text": "Tomoki Wada, Takuya Mori, Ryosuke Takemura, Hideki Yotsuida",
+      "affiliations": [
+        "Japan Animal Cardiovascular Care Team, Osaka, Japan.",
+        "Kinki Animal Medical Training Institute & Veterinary Clinic, Osaka, Japan.",
+        "Department of Small Animal Clinical Sciences, College of Veterinary Medicine, University of Florida, Gainesville, FL, United States."
+      ],
+      "universities": [
+        "University of Florida"
+      ],
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-11-13",
+      "sort_date": "2026-11-13",
+      "volume": "13",
+      "issue": "",
+      "pages": "1998620",
+      "abstract": "Four dogs with mitral regurgitation (MR) secondary to myxomatous mitral valve disease (MMVD) were referred for mitral valve plasty (MVP). Electrocardiography revealed the absence of P waves and irregular RR intervals in all dogs, confirming atrial fibrillation (AF). Echocardiography showed mitral valve prolapse with regurgitation and enlargement of the left atrium (LA) and left ventricle. All dogs underwent MVP under cardiopulmonary bypass (CPB) with chordal reconstruction and annuloplasty, combined with left atrial appendage (LAA) excision as an adjunctive procedure to address potential LAA blood stasis, thrombus formation, and arrhythmogenic substrate. Postoperatively, episodes of AF or other supraventricular tachyarrhythmias occurred in all dogs; however, sinus rhythm (SR) was restored in all dogs and was documented on follow-up surface electrocardiograms (ECGs) more than 1 year after surgery, although AF later recurred in one dog. LA size decreased after surgery, although LA enlargement persisted at 3 months. These cases illustrate the postoperative rhythm changes following MVP with concomitant LAA excision and highlight the importance of longitudinal rhythm assessment. Larger comparative studies with systematic rhythm monitoring are needed to evaluate postoperative rhythm outcomes and the contributions of the individual procedures. Moreover, because all four dogs weighed less than 10 kg, these findings cannot be generalized to medium- and large-sized dogs.",
+      "doi": "10.3389/fvets.2026.1998620",
+      "pmcid": "PMC13811920",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43104920/",
+      "species": "Canine",
+      "topics": [
+        "MMVD / Mitral Valve",
+        "Arrhythmia",
+        "Echocardiography",
+        "ECG / Holter"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.3389/fvets.2026.1998620",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00"
+    },
+    {
       "pmid": "43094028",
       "title": "A Pilot Whole-Genome Sequencing Study of Candidate Genes for Myxomatous Mitral Valve Disease in Maltese Dogs.",
       "authors_text": "Kyu-Tae Kim, Ki-Ho Lee, Euiseo Hong, Sangwon Yoon, Dongwon Seo, Kun-Ho Song",
@@ -582,9 +625,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-11-21T05:27:41.161257+00:00",
-      "citation_checked_at": "2026-11-28T06:05:58.385869+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-28T06:05:58.385869+00:00"
+      "citation_updated_at": "2026-11-28T06:05:58.385869+00:00",
+      "citation_checked_at": "2026-11-28T06:05:58.385869+00:00"
     },
     {
       "pmid": "43056865",
@@ -744,8 +787,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-15T04:38:17.611791+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-22T04:52:53.317332+00:00",
-      "citation_checked_at": "2026-11-22T04:52:53.317332+00:00"
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00"
     },
     {
       "pmid": "43025057",
@@ -785,8 +828,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-15T04:38:17.611791+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-22T04:52:53.317332+00:00",
-      "citation_checked_at": "2026-11-22T04:52:53.317332+00:00"
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00"
     },
     {
       "pmid": "43025054",
@@ -832,8 +875,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-15T04:38:17.611791+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-22T04:52:53.317332+00:00",
-      "citation_checked_at": "2026-11-22T04:52:53.317332+00:00"
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00"
     },
     {
       "pmid": "43027166",
@@ -878,8 +921,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-15T04:38:17.611791+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-22T04:52:53.317332+00:00",
-      "citation_checked_at": "2026-11-22T04:52:53.317332+00:00"
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00"
     },
     {
       "pmid": "43021594",
@@ -1080,16 +1123,16 @@
     {
       "pmid": "",
       "external_id": "jvc-77e34031b00c53a8",
-      "title": "DIAGNOSIS OF PARACHUTE MITRAL VALVE DYSPLASIA IN TWO CATS",
-      "authors_text": "María Raquel Moreno-Carbonero, Melissa Papa, Elisabetta Boz, Stefania Signorelli, Viviana Forti, Massimiliano Tursi, Claudio Maria Bussadori",
+      "title": "Diagnosis of parachute mitral valve dysplasia in two cats",
+      "authors_text": "M.R. Moreno-Carbonero, M. Papa, E. Boz, S. Signorelli, V. Forti, M. Tursi, C. Bussadori",
       "affiliations": [],
       "universities": [],
       "journal": "Journal of Veterinary Cardiology",
-      "publication_date": "Article in Press · 2026-11-05",
-      "sort_date": "2026-11-05",
-      "volume": "",
+      "publication_date": "February 2027",
+      "sort_date": "2027-02-01",
+      "volume": "69",
       "issue": "",
-      "pages": "",
+      "pages": "30-35",
       "abstract": "",
       "doi": "10.1016/j.jvc.2026.10.005",
       "pii": "S1760273426001220",
@@ -1102,16 +1145,19 @@
       ],
       "selected_journal": true,
       "matched_authors": [],
-      "article_in_press": true,
-      "publisher_formal": false,
+      "article_in_press": false,
+      "publisher_formal": true,
       "early_online_date": "2026-11-05",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.10.005",
       "first_seen_as_preproof_at": "2026-11-07",
       "ever_article_in_press": true,
-      "publication_status": "article_in_press",
-      "formally_published": false,
-      "recently_formally_published": false,
+      "formally_published": true,
+      "publication_status": "formally_published",
+      "publication_transition": "article_in_press_to_formal",
+      "formal_publication_detected_at": "2026-11-29T05:25:05.532753+00:00",
+      "formal_publication_highlight_until": "2026-12-06T05:25:05.532753+00:00",
+      "recently_formally_published": true,
       "first_collected_at": "2026-11-07T04:27:30.264460+00:00",
       "citation_count": 0,
       "citation_updated_at": "2026-11-28T06:05:58.385869+00:00",
@@ -1329,8 +1375,8 @@
       "recently_formally_published": true,
       "first_collected_at": "2026-11-01T04:06:07.889732+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-22T04:52:53.317332+00:00",
-      "citation_checked_at": "2026-11-22T04:52:53.317332+00:00"
+      "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
+      "citation_checked_at": "2026-11-29T05:25:05.532753+00:00"
     },
     {
       "pmid": "43044383",
@@ -55328,14 +55374,17 @@
       ],
       "selected_journal": true,
       "matched_authors": [],
-      "article_in_press": false,
+      "article_in_press": true,
       "publisher_formal": false,
       "source_type": "pubmed",
-      "article_url": "",
+      "article_url": "https://www.sciencedirect.com/science/article/pii/S1760273425001146?dgcid=rss_sd_all",
+      "pii": "S1760273425001146",
+      "early_online_date": "2025-11-03",
       "tracking_key": "doi:10.1016/j.jvc.2025.10.007",
       "first_seen_as_preproof_at": "2026-09-24",
-      "early_online_date": "2025-11-03",
-      "publication_status": "published",
+      "ever_article_in_press": true,
+      "publication_status": "article_in_press",
+      "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-07-21T05:10:47.931966+00:00",
       "citation_count": 0,
