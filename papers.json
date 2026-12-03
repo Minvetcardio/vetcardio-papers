@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T19:55:29.155125+00:00",
-  "total": 4677,
+  "generated_at": "2026-12-03T23:33:11.415257+00:00",
+  "total": 4678,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -349,6 +349,44 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "43128470",
+      "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
+      "authors_text": "Carlotta Valente, Nicolò Mastromattei, Carlo Guglielmini, Helen Poser, Tommaso Banzato, David Chiavegato, Roberto Venturini, Barbara Contiero, Alessandro Zotti",
+      "affiliations": [
+        "Department of Animal Medicine, Production, and Health, University of Padua, Padua, Italy.",
+        "AniCura Clinica Veterinaria Arcella, Padua, Italy."
+      ],
+      "universities": [],
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-11-18",
+      "sort_date": "2026-11-18",
+      "volume": "13",
+      "issue": "",
+      "pages": "1995426",
+      "abstract": "INRODUCTION: Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully established. The aims of this study were to evaluate the inter-observer reliability, agreement and intra-observer repeatability of VHS, LA-VHS, VLAS, and RLAD in cats and to assess their diagnostic accuracy for identifying moderate-to-severe LAE.\nMETHODS: In this retrospective, multicenter study, right lateral thoracic radiographs of cats of any age, sex, or body weight were retrieved from the medical databases of two institutions. Only cats that underwent radiographic and echocardiographic examinations during the same clinical evaluation were included. Echocardiography was used to diagnose feline cardiomyopathies (FCMPs) and grade the severity of LAE.\nRESULTS: A total of 86 cats were included, comprising 33 cardiologically healthy controls and 53 cats with FCMPs. Of these, 33 cats (38.4%) had no LAE, 12 (13.9 %) had mild LAE, 6 (7%) had moderate LAE, and 35 (40.7%) had severe LAE. Each radiograph was independently evaluated by three observers with different levels of clinical expertise in veterinary radiology and cardiology. Inter-observer reliability, intra-observer repeatability and agreement of the radiographic measurements, correlations between radiographic indices and echocardiographic assessment of LAE, and their diagnostic accuracy for detecting moderate-to-severe LAE were evaluated. All radiographic indices showed good-to-excellent inter-observer reliability, with intraclass correlation coefficients (ICCs) ranging from 0.85 to 0.97 and median coefficients of variation (CVs) ranging from 3% to 11%. Intra-observer repeatability was generally good to excellent, with ICCs ranging from 0.70 to 0.99 and median CVs ranging from 0.7% to 9.3%. However, significant differences in VHS and RLAD measurements were observed among observers (both p < 0.001). Diagnostic accuracy for detecting moderate-to-severe LAE was consistent across observers, with areas under the curve ranging from 0.73 to 0.83. The VHS, LA-VHS, VLAS and RLAD showed moderate-to-good diagnostic accuracy in cats.\nCONCLUSION: These indices may therefore serve as useful supportive tools for screening and initial clinical assessment when LAE or underlying cardiac disease is suspected, although their diagnostic accuracy remains insufficient for use as stand-alone diagnostic tests in clinical practice.",
+      "doi": "10.3389/fvets.2026.1995426",
+      "pmcid": "PMC13823670",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
+      "species": "Feline",
+      "topics": [
+        "Cardiomyopathy",
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.3389/fvets.2026.1995426",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00"
+    },
+    {
       "pmid": "43118299",
       "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
       "authors_text": "Mario Vastano, Alexander J German, Joanna Dukes-McEwan, Alexander Brown, Siddharth Sudunagunta, Christopher Linney",
@@ -367,7 +405,7 @@
       "pages": "",
       "abstract": "BACKGROUND: French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined.\nHYPOTHESIS/OBJECTIVES: To identify variables causally associated with survival in FBDs with PS.\nANIMALS: One hundred thirteen client-owned FBDs diagnosed with PS.\nMETHODS: Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic graph. Posterior probability distributions of hazard ratios (HR) were estimated by Hamiltonian Monte Carlo, with an informed prior probability distribution incorporated when prior knowledge was available.\nRESULTS: Of 113 dogs, 81 underwent intervention (59 balloon pulmonary valvuloplasty [BPV], 18 transpulmonary stent angioplasty, 4 both) and 99 received atenolol. Concurrent congenital disease (HR 3.14; 89% highest density interval 1.59, 4.99), clinical signs (HR 3.01; 1.10, 5.36) and right-sided congestive heart failure (HR 3.37; 0.83, 7.15) were associated with greater hazard of death. Higher normalized end-diastolic right ventricular free-wall diameter (RVFWd; HR 1.82; 1.32, 2.37) and right atrial diastolic diameter (RAD; HR 1.36; 0.98, 1.78), and were associated with greater hazard of death, whereas greater tricuspid annular plane systolic excursion was protective (HR 0.69; 0.43, 0.97). Intervention did not improve survival (HR 0.90; 0.37, 01.58), but high-pressure BPV (28 dogs) potentially conveyed a survival advantage (HR 0.43; 0.09, 0.89) over low-pressure BPV (35 dogs). Atenolol therapy, after intervention, was protective (HR 0.26; 0.08, 0.50).\nCONCLUSIONS AND CLINICAL IMPORTANCE: Survival in FBDs with PS is negatively associated with clinical status, RAD, and RVFWd, but positively associated with atenolol therapy.",
       "doi": "10.1093/jvimsj/aalag306",
-      "pmcid": "",
+      "pmcid": "PMC13822876",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
       "species": "Canine",
       "topics": [
@@ -387,9 +425,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
-      "citation_checked_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-02T19:55:29.155125+00:00"
+      "citation_updated_at": "2026-12-02T19:55:29.155125+00:00",
+      "citation_checked_at": "2026-12-02T19:55:29.155125+00:00"
     },
     {
       "pmid": "43118298",
@@ -410,7 +448,7 @@
       "pages": "",
       "abstract": "BACKGROUND: Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown.\nHYPOTHESIS/OBJECTIVES: We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs.\nANIMALS: Six healthy research colony adult beagle dogs.\nMATERIALS AND METHODS: A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study was performed comparing 7 echocardiographic timepoints. Dogs received pimobendan (0.15 mg/kg IV) followed by a 30-day washout period and then OM [0.25 mg/kg IV bolus and 0.25 mg/kg/hr IV constant-rate infusion (CRI) ×15 minutes] followed by dual therapy (OM 0.25 mg/kg/hr IV CRI given concurrently with pimobendan at 0.15 mg/kg IV). The change from vehicle control for select echocardiographic values, electrocardiographic measurements, blood pressure, and safety assessments were compared between each treatment group.\nRESULTS: Dual therapy increased left ventricular ejection fraction by 14% when compared to pimobendan alone (95% CI, 1.2-25.9, P = .04), and 13% when compared to OM alone (95% CI, 1.2-23.7, P = .03). PQ interval decreased after dual therapy by 9.53 msec when compared to pimobendan alone (95% CI, -0.9 to -18.2, P = .04) and 15 msec when compared to OM alone (95% CI, -3.2 to -27.4, P = .02). No adverse events were noted with intravenous administration of pimobendan, OM, or dual therapy in this study.\nCONCLUSIONS AND CLINICAL IMPORTANCE: Dual therapy was well-tolerated and improved systolic function compared to pimobendan or OM alone.",
       "doi": "10.1093/jvimsj/aalag305",
-      "pmcid": "",
+      "pmcid": "PMC13822872",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43118298/",
       "species": "Canine",
       "topics": [
@@ -431,9 +469,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
-      "citation_checked_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-02T19:55:29.155125+00:00"
+      "citation_updated_at": "2026-12-02T19:55:29.155125+00:00",
+      "citation_checked_at": "2026-12-02T19:55:29.155125+00:00"
     },
     {
       "pmid": "43113607",
@@ -590,8 +628,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "",
@@ -630,8 +668,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "43080578",
@@ -673,8 +711,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "43070051",
@@ -1084,24 +1122,27 @@
       "citation_checked_at": "2026-11-28T06:05:58.385869+00:00"
     },
     {
-      "pmid": "",
-      "external_id": "jvc-1b237a36fe604595",
-      "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone",
-      "authors_text": "Nora Schreiber, Mirja Christine Nolff, Carolina Meira, Paula Grest, Tony Glaus",
-      "affiliations": [],
+      "pmid": "43125891",
+      "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
+      "authors_text": "N Schreiber, M C Nolff, C Meira, P Grest, T Glaus",
+      "affiliations": [
+        "Division of Cardiology, Clinic for Small Animal Medicine, Vetsuisse Faculty, University of Zurich, Switzerland. Electronic address: nschreiber@vetclinics.uzh.ch.",
+        "Clinic for Small Animal Surgery, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Division of Anaesthesiology, Department of Clinical Diagnostics and Services, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Institute of Veterinary Pathology, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Division of Cardiology, Clinic for Small Animal Medicine, Vetsuisse Faculty, University of Zurich, Switzerland."
+      ],
       "universities": [],
-      "journal": "Journal of Veterinary Cardiology",
-      "publication_date": "Article in Press · 2026-11-12",
+      "journal": "Journal of veterinary cardiology : the official journal of the European Society of Veterinary Cardiology",
+      "publication_date": "2026-11-12",
       "sort_date": "2026-11-12",
-      "volume": "",
+      "volume": "69",
       "issue": "",
-      "pages": "",
-      "abstract": "",
+      "pages": "36-43",
+      "abstract": "A nine-year-old intact male German shepherd and a five-year-old neutered male domestic shorthaired cat were presented with right-sided heart failure secondary to constrictive pericarditis and underwent pericardiectomy. Both had histological findings and intracardiac pressure measurements compatible with constrictive pericarditis. Intraoperatively, the dog and cat epicardia exhibited a greyish, matte discoloration. Postpericardiectomy, right-sided congestive heart failure persisted, secondary to suspected constrictive epicarditis. Medical treatment in the dog was started with colchicine (0.03 mg/kg every 24 h per os) seven days after surgery for three months. In the cat, medical treatment was initiated with prednisolone (starting dose 1 mg/kg every 24 h per os), three days after surgery for three months; torasemide (starting dose 0.125 mg/kg, respectively, 0.75 mg/cat, every 24 h per os) was added one week after surgery for seven weeks. Both animals completely recovered from right-sided heart failure. The dog remained clinically well for two years until euthanasia for pulmonary carcinoma; the cat is still alive and asymptomatic six years after initial presentation. Epicarditis is a rare and dreaded complication of pericarditis in humans and small animals. Anti-inflammatory and antifibrotic medical treatment can lead to long-term cure.",
       "doi": "10.1016/j.jvc.2026.11.002",
-      "pii": "S1760273426001244",
       "pmcid": "",
-      "pubmed_url": "",
-      "article_url": "https://doi.org/10.1016/j.jvc.2026.11.002",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43125891/",
       "species": "Both",
       "topics": [
         "Heart Failure",
@@ -1109,16 +1150,21 @@
       ],
       "selected_journal": true,
       "matched_authors": [],
-      "article_in_press": true,
-      "publisher_formal": false,
-      "early_online_date": "2026-11-12",
-      "source_type": "sciencedirect_rss",
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "https://doi.org/10.1016/j.jvc.2026.11.002",
+      "pii": "S1760273426001244",
       "tracking_key": "doi:10.1016/j.jvc.2026.11.002",
       "first_seen_as_preproof_at": "2026-11-13",
+      "early_online_date": "2026-11-12",
       "ever_article_in_press": true,
-      "publication_status": "article_in_press",
-      "formally_published": false,
-      "recently_formally_published": false,
+      "formally_published": true,
+      "publication_status": "formally_published",
+      "publication_transition": "article_in_press_to_formal",
+      "formal_publication_detected_at": "2026-12-03T23:33:11.415257+00:00",
+      "formal_publication_highlight_until": "2026-12-10T23:33:11.415257+00:00",
+      "recently_formally_published": true,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
       "citation_updated_at": "2026-11-27T06:31:10.570076+00:00",
@@ -1454,11 +1500,11 @@
       "formally_published": true,
       "publication_status": "formally_published",
       "publication_transition": "article_in_press_to_formal",
-      "recently_formally_published": true,
+      "recently_formally_published": false,
       "first_collected_at": "2026-11-04T04:40:47.321324+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "43085194",
@@ -1501,7 +1547,7 @@
       "formally_published": true,
       "publication_status": "formally_published",
       "publication_transition": "article_in_press_to_formal",
-      "recently_formally_published": true,
+      "recently_formally_published": false,
       "first_collected_at": "2026-11-01T04:06:07.889732+00:00",
       "citation_count": 0,
       "citation_updated_at": "2026-11-29T05:25:05.532753+00:00",
@@ -1731,8 +1777,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "42944160",
@@ -1769,8 +1815,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_checked_at": "2026-11-26T06:40:22.095013+00:00"
+      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
+      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
     },
     {
       "pmid": "42921832",
@@ -31508,7 +31554,7 @@
       "pages": "1193-1199",
       "abstract": "OBJECTIVES: The objective of the study was to describe the use of sodium bicarbonate in dogs and cats.\nMATERIALS AND METHODS: Retrospective descriptive study of animals administered sodium bicarbonate from 2019 to 2023 in a university teaching hospital. Data collected included clinical use, dose and infusion duration, pre- and post- sodium bicarbonate venous blood gas values and perfusion parameters and outcome.\nRESULTS: Twenty-five dogs and 28 cats were identified. Kidney disease was the most common indication for sodium bicarbonate administration in dogs and cats. The median dose of sodium bicarbonate administered in dogs and cats was 2.12 mEq/kg (range: 0.68 to 6.48 mEq/kg) and 2.49 mEq/kg (range: 1 to 6.48 mEq/kg), respectively. The most common dilution of sodium bicarbonate administered was 1 mL sodium bicarbonate diluted with 6 mL of sterile water, and the median infusion time was 6 hours (range <1 to 24 hours). The overall mean pH was significantly higher following sodium bicarbonate administration (N = 46; pH 7.020 vs. 7.128). Ionised hypocalcaemia following sodium bicarbonate was identified in 33% (15/46) of animals. Hypernatraemia was rare (N = 2). There was no correlation between sodium bicarbonate dose with change in pH, HCO3, ionised calcium, sodium or potassium. There was no significant association with sodium bicarbonate dose and survival (OR: 0.724, 95% CI 0.410 to 1.277) or pH change and survival (OR: 0.676, 95% CI 0.323 to 1.410).\nCLINICAL SIGNIFICANCE: This study provides a description of current indications, dosing and electrolyte changes that may occur in animals administered sodium bicarbonate.",
       "doi": "10.1111/jsap.70174",
-      "pmcid": "",
+      "pmcid": "PMC13826861",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42460852/",
       "species": "Both",
       "topics": [
@@ -55802,12 +55848,17 @@
       "matched_authors": [
         "E. Christopher Orton"
       ],
-      "article_in_press": false,
+      "article_in_press": true,
       "publisher_formal": false,
       "source_type": "pubmed",
-      "article_url": "",
+      "article_url": "https://www.sciencedirect.com/science/article/pii/S1760273425001122?dgcid=rss_sd_all",
+      "pii": "S1760273425001122",
+      "early_online_date": "2025-10-18",
       "tracking_key": "doi:10.1016/j.jvc.2025.10.005",
-      "publication_status": "published",
+      "ever_article_in_press": true,
+      "first_seen_as_preproof_at": "2026-12-03",
+      "publication_status": "article_in_press",
+      "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-07-21T05:10:47.931966+00:00",
       "citation_count": 3,
