@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T05:38:18.659904+00:00",
-  "total": 4678,
+  "generated_at": "2026-12-07T05:58:53.451792+00:00",
+  "total": 4679,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -348,6 +348,45 @@
   ],
   "citation_source": "OpenAlex",
   "papers": [
+    {
+      "pmid": "43144579",
+      "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
+      "authors_text": "Miyu Hiramoto, Naoko Shiozawa, Chieko Ishikawa, Kazuto Tanaka, Naoki Sekiguchi, Seijirow Goya",
+      "affiliations": [
+        "Laboratory of Veterinary Radiology, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0880, Japan.",
+        "Nihon University Animal Medical Center, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0813, Japan.",
+        "Tanaka Animal Hospital, Ayase, Kanagawa 252-1107, Japan.",
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0880, Japan."
+      ],
+      "universities": [],
+      "journal": "Journal of veterinary internal medicine",
+      "publication_date": "2026-11",
+      "sort_date": "2026-11-02",
+      "volume": "40",
+      "issue": "6",
+      "pages": "",
+      "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was connected to the morphologic right ventricle (RV), indicating atrioventricular discordance. The pulmonary artery originated from the morphologic LV, whereas the aorta arose from the morphologic RV, indicating ventriculoarterial discordance. Moreover, pulmonary stenosis was also observed. Consequently, the cat was diagnosed with mirror-image congenitally corrected transposition of the great arteries (ccTGA) with pulmonary stenosis. CT further demonstrated esophageal stenosis associated with an aberrant right subclavian artery, asplenia, and heterotaxy. Multimodal imaging using echocardiography and cardiac CT with ECG gating facilitated antemortem diagnosis of mirror-image ccTGA.",
+      "doi": "10.1093/jvimsj/aalag313",
+      "pmcid": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
+      "species": "Feline",
+      "topics": [
+        "Congenital Heart Disease",
+        "Echocardiography",
+        "ECG / Holter"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.1093/jvimsj/aalag313",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-07T05:58:53.451792+00:00",
+      "citation_checked_at": "2026-12-07T05:58:53.451792+00:00"
+    },
     {
       "pmid": "43128470",
       "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
@@ -1296,8 +1335,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-09T04:26:54.931789+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-30T05:57:24.321830+00:00",
-      "citation_checked_at": "2026-11-30T05:57:24.321830+00:00"
+      "citation_updated_at": "2026-12-07T05:58:53.451792+00:00",
+      "citation_checked_at": "2026-12-07T05:58:53.451792+00:00"
     },
     {
       "pmid": "43110904",
@@ -1863,8 +1902,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-26T03:00:25.402599+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-11-30T05:57:24.321830+00:00",
-      "citation_checked_at": "2026-11-30T05:57:24.321830+00:00"
+      "citation_updated_at": "2026-12-07T05:58:53.451792+00:00",
+      "citation_checked_at": "2026-12-07T05:58:53.451792+00:00"
     },
     {
       "pmid": "42908898",
