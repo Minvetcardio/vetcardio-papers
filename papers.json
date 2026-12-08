@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:58:53.451792+00:00",
+  "generated_at": "2026-12-08T09:40:23.529663+00:00",
   "total": 4679,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
@@ -367,7 +367,7 @@
       "pages": "",
       "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was connected to the morphologic right ventricle (RV), indicating atrioventricular discordance. The pulmonary artery originated from the morphologic LV, whereas the aorta arose from the morphologic RV, indicating ventriculoarterial discordance. Moreover, pulmonary stenosis was also observed. Consequently, the cat was diagnosed with mirror-image congenitally corrected transposition of the great arteries (ccTGA) with pulmonary stenosis. CT further demonstrated esophageal stenosis associated with an aberrant right subclavian artery, asplenia, and heterotaxy. Multimodal imaging using echocardiography and cardiac CT with ECG gating facilitated antemortem diagnosis of mirror-image ccTGA.",
       "doi": "10.1093/jvimsj/aalag313",
-      "pmcid": "",
+      "pmcid": "PMC13840940",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
       "species": "Feline",
       "topics": [
