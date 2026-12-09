@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:40:23.529663+00:00",
+  "generated_at": "2026-12-09T09:24:23.346984+00:00",
   "total": 4679,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
@@ -546,7 +546,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-01T14:02:09.277929+00:00",
-      "citation_checked_at": "2026-12-01T14:02:09.277929+00:00"
+      "citation_checked_at": "2026-12-09T09:24:23.346984+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-09T09:24:23.346984+00:00"
     },
     {
       "pmid": "43104920",
@@ -49270,7 +49272,8 @@
       "species": "Feline",
       "topics": [
         "Cardiomyopathy",
-        "Echocardiography"
+        "Echocardiography",
+        "ECG / Holter"
       ],
       "selected_journal": true,
       "matched_authors": [
