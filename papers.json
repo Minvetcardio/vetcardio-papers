@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:47:27.154280+00:00",
-  "total": 4679,
+  "generated_at": "2026-12-11T13:30:07.861767+00:00",
+  "total": 4680,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -349,6 +349,42 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "43167265",
+      "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+      "authors_text": "Koichi Shimizu, Chiaki Saito, Michio Fujita",
+      "affiliations": [
+        "Veterinary Medical Teaching Hospital, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-cho, Musashino-shi, Tokyo 184-8602, Japan.",
+        "Laboratory of Veterinary Radiology, School of Veterinary Medicine, Faculty of Veterinary Medicine, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-cho, Musashino-shi, Tokyo 184-8602, Japan."
+      ],
+      "universities": [],
+      "journal": "Journal of feline medicine and surgery",
+      "publication_date": "2026-12-10",
+      "sort_date": "2026-12-10",
+      "volume": "",
+      "issue": "",
+      "pages": "1098612X261514585",
+      "abstract": "ObjectivesRespiratory diseases may increase pulmonary vascular resistance through hypoxic pulmonary vasoconstriction and affect right ventricular (RV) function. However, the association between respiratory disease subtype and RV systolic function in cats is unclear. This study evaluated echocardiographic findings suggestive of overt pulmonary hypertension (PH) and compared longitudinal RV systolic function between cats with restrictive lung disease (RLD) and obstructive airway/lung disease (OALD).MethodsFourteen healthy cats and 16 cats with respiratory disease (6 RLD, 10 OALD) were evaluated. All cats underwent physical examination and transthoracic echocardiography, and indirect blood pressure measurement was attempted in all cats. Cats with respiratory disease additionally underwent thoracic radiography, pulse oximetry and venous blood gas analysis. Longitudinal RV systolic function was assessed using tricuspid annular systolic velocity (RVs') and tricuspid annular plane systolic excursion (TAPSE).ResultsNone of the cats showed a combination of echocardiographic findings suggestive of overt PH. Venous blood gas parameters and SpO2 did not differ significantly between RLD and OALD groups. RVs' differed among the three groups (Welch's one-way ANOVA, p < 0.001) and was lower in RLD cats than in healthy cats (p = 0.001). TAPSE also differed among the three groups (one-way ANOVA, p = 0.033) and was lower in RLD cats than in healthy cats (p = 0.026). No significant differences in RVs' or TAPSE were observed between the RLD and OALD groups. No significant differences were observed among groups in right atrial diameter, RV outflow tract acceleration time, acceleration time-to-ejection time ratio or RV velocity time integral.Conclusions and relevanceIn the absence of echocardiographic findings suggestive of overt PH, cats with RLD had lower RVs' and TAPSE than healthy cats. Subtle alterations in longitudinal RV systolic function may occur in cats with RLD even without overt PH, although their clinical significance remains uncertain.",
+      "doi": "10.1177/1098612x261514585",
+      "pmcid": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
+      "species": "Feline",
+      "topics": [
+        "Pulmonary Hypertension",
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": false,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.1177/1098612x261514585",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+    },
+    {
       "pmid": "43144579",
       "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
       "authors_text": "Miyu Hiramoto, Naoko Shiozawa, Chieko Ishikawa, Kazuto Tanaka, Naoki Sekiguchi, Seijirow Goya",
@@ -422,8 +458,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-03T23:33:11.415257+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43118299",
@@ -629,8 +665,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-27T06:31:10.570076+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "",
@@ -669,8 +705,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "",
@@ -709,8 +745,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43080578",
@@ -752,8 +788,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43070051",
@@ -868,8 +904,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43054081",
@@ -907,8 +943,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43044240",
@@ -1205,11 +1241,11 @@
       "formally_published": true,
       "publication_status": "formally_published",
       "publication_transition": "article_in_press_to_formal",
-      "recently_formally_published": true,
+      "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43131663",
@@ -1256,11 +1292,11 @@
       "formally_published": true,
       "publication_status": "formally_published",
       "publication_transition": "article_in_press_to_formal",
-      "recently_formally_published": true,
+      "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43017042",
@@ -1297,8 +1333,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-04T12:47:57.596843+00:00",
-      "citation_checked_at": "2026-12-04T12:47:57.596843+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "42995609",
@@ -1554,8 +1590,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-04T04:40:47.321324+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "43085194",
@@ -1828,8 +1864,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "42944160",
@@ -1866,8 +1902,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-03T23:33:11.415257+00:00",
-      "citation_checked_at": "2026-12-03T23:33:11.415257+00:00"
+      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
+      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
     },
     {
       "pmid": "42921832",
@@ -2768,7 +2804,7 @@
       "volume": "68",
       "issue": "",
       "pages": "137-148",
-      "abstract": "INTRODUCTION/OBJECTIVES: Hypertrophic cardiomyopathy (HCM) is defined by increased left ventricular wall thickness (LVWT), making accurate measurement essential. Contrast-enhanced echocardiography (C-ECHO) improves myocardial border delineation. We aimed to evaluate whether C-ECHO provides more reliable LVWT measurements in cats than standard echocardiography (S-ECHO).\nANIMALS, MATERIALS AND METHODS: Forty-five cats (32 with an LVWT <6 mm and 13 with an LVWT ≥6 mm) were prospectively enrolled in the study. Two-dimensional right parasternal short-axis images were acquired before and after contrast administration (SonoVue: 0.05 mL/kg [0.04-0.14 mL/kg]). Septal and posterior wall thickness values were measured using both modalities. Agreement and reliability were assessed using Bland-Altman analysis, Kappa statistics, and intraclass correlation coefficients.\nRESULTS: Left ventricular wall thickness was greater with S-ECHO than C-ECHO (maximal LVWT: 5.0 mm [2.8-9.5 mm] vs. 4.2 mm [2.5-8.9 mm], P < 0.0001). On average, the LVWT measured by S-ECHO was 0.61 mm greater than that obtained by C-ECHO. Agreement between S-ECHO and C-ECHO for HCM diagnosis was only moderate (Kappa: 0.50). The Bland-Altman analysis showed fixed biases and wide 95% limits of agreement (LoA) for LVWT (septum: bias: 0.8 mm, LoA: -0.7-2.3 mm; posterior wall: bias: 0.4 mm, LoA: -1.1-2.0 mm). Contrast-enhanced echocardiography demonstrated higher measurement reliability (intraclass correlation coefficient: 0.99 vs. 0.96).\nSTUDY LIMITATIONS: A low-mechanical index preset was not used, and measurements were not timed using an electrocardiogram (ECG).\nCONCLUSIONS: Standard echocardiography seems to overestimate LVWT compared to C-ECHO, consistent with findings reported in human studies. Contrast-enhanced echocardiography improves measurement reliability. These findings support its use to enhance HCM assessment in cats.",
+      "abstract": "INTRODUCTION/OBJECTIVES: Hypertrophic cardiomyopathy (HCM) is defined by increased left ventricular wall thickness (LVWT), making accurate measurement essential. Contrast-enhanced echocardiography (C-ECHO) improves myocardial border delineation. We aimed to evaluate whether C-ECHO provides more reliable LVWT measurements in cats than standard echocardiography (S-ECHO).\nANIMALS, MATERIALS AND METHODS: Forty-five cats (32 with an LVWT <6 mm and 13 with an LVWT ≥6 mm) were prospectively enrolled in the study. Two-dimensional right parasternal short-axis images were acquired before and after contrast administration (SonoVue: 0.05 mL/kg [0.04-0.14 mL/kg]). Septal and posterior wall thickness values were measured using both modalities. Agreement and reliability were assessed using Bland-Altman analysis, Kappa statistics, and intraclass correlation coefficients.\nRESULTS: Left ventricular wall thickness was greater with S-ECHO than C-ECHO (maximal LVWT: 5.0 mm [2.8-9.5 mm] vs. 4.2 mm [2.5-8.9 mm], P<0.0001). On average, the LVWT measured by S-ECHO was 0.61 mm greater than that obtained by C-ECHO. Agreement between S-ECHO and C-ECHO for HCM diagnosis was only moderate (Kappa: 0.50). The Bland-Altman analysis showed fixed biases and wide 95% limits of agreement (LoA) for LVWT (septum: bias: 0.8 mm, LoA: -0.7-2.3 mm; posterior wall: bias: 0.4 mm, LoA: -1.1-2.0 mm). Contrast-enhanced echocardiography demonstrated higher measurement reliability (intraclass correlation coefficient: 0.99 vs. 0.96).\nSTUDY LIMITATIONS: A low-mechanical index preset was not used, and measurements were not timed using an electrocardiogram (ECG).\nCONCLUSIONS: Standard echocardiography seems to overestimate LVWT compared to C-ECHO, consistent with findings reported in human studies. Contrast-enhanced echocardiography improves measurement reliability. These findings support its use to enhance HCM assessment in cats.",
       "doi": "10.1016/j.jvc.2026.09.005",
       "pmcid": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42925801/",
@@ -3440,7 +3476,7 @@
       "volume": "68",
       "issue": "",
       "pages": "94-101",
-      "abstract": "Three dogs with advanced myxomatous mitral valve disease underwent left atrial decompression (LAD) via transseptal puncture and balloon atrial septostomy as a palliative treatment for refractory left-sided congestive heart failure. Variable degrees of pulmonary hypertension were present at the time of LAD. Each dog initially exhibited predominantly left-to-right shunting across the iatrogenic atrial septal defect but subsequently developed clinically relevant right-to-left shunting in the postoperative period. Progressive hypoxaemia, haemodynamic instability and clinical deterioration occurred in all cases, culminating in death or euthanasia. Right-to-left shunting following LAD has not been previously reported in dogs. These cases illustrate the potential for adverse shunt reversal in dogs with and emphasize the importance of careful case selection and postprocedural monitoring.",
+      "abstract": "Three dogs with advanced myxomatous mitral valve disease underwent left atrial decompression (LAD) via trans-septal puncture and balloon atrial septostomy as a palliative treatment for refractory left-sided congestive heart failure. Variable degrees of pulmonary hypertension were present at the time of LAD. Each dog initially exhibited predominantly left-to-right shunting across the iatrogenic atrial septal defect but subsequently developed clinically relevant right-to-left shunting in the postoperative period. Progressive hypoxaemia, haemodynamic instability and clinical deterioration occurred in all cases, culminating in death or euthanasia. Right-to-left shunting following LAD has not been previously reported in dogs. These cases illustrate the potential for adverse shunt reversal in dogs with and emphasize the importance of careful case selection and postprocedural monitoring.",
       "doi": "10.1016/j.jvc.2026.09.002",
       "pmcid": "",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42854588/",
@@ -3648,7 +3684,7 @@
     },
     {
       "pmid": "42843176",
-      "title": "Rapid arteriotomy or venotomy site closure using a pre-placed purse-string suture technique in dogs.",
+      "title": "Rapid arteriotomy or venotomy site closure using a preplaced purse-string suture technique in dogs.",
       "authors_text": "K V Pierce, B A Scansen, Z English, B M Potter, E C Orton",
       "affiliations": [
         "Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, CO, USA; Department of Clinical Sciences, College of Veterinary Medicine, North Carolina State University, 1060 William Moore Drive, Raleigh, NC, USA.",
