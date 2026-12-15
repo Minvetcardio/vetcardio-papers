@@ -1639,6 +1639,151 @@ def fetch_jvc_feed(
     return additions, marked_existing, formal_updates
 
 
+
+FRONTIERS_CROSSREF_ISSN = "2297-1769"
+FRONTIERS_CROSSREF_LOOKBACK_DAYS = 30
+FRONTIERS_CROSSREF_SOURCE = "frontiers_crossref"
+
+
+def parse_frontiers_crossref(item: dict) -> dict | None:
+    doi = normalize_doi(str(item.get("DOI") or ""))
+    titles = item.get("title") or []
+    title = strip_markup(str(titles[0])) if titles else ""
+    if not doi.startswith("10.3389/fvets.") or not title:
+        return None
+    abstract = strip_markup(str(item.get("abstract") or ""))
+    rows, names, affiliations = [], [], []
+    for author in item.get("author") or []:
+        last = clean(str(author.get("family") or ""))
+        fore = clean(str(author.get("given") or ""))
+        initials = "".join(part[0] for part in re.findall(r"[^\W\d_]+", fore))
+        if last:
+            rows.append({"last": last, "fore": fore, "initials": initials})
+        name = clean(f"{fore} {last}") or clean(str(author.get("name") or ""))
+        if name:
+            names.append(name)
+        for affiliation in author.get("affiliation") or []:
+            value = clean(str(affiliation.get("name") or ""))
+            if value and value not in affiliations:
+                affiliations.append(value)
+    tracked = matched_authors(rows)
+    species = classify_species(f"{title} {abstract}", [])
+    relevant = is_relevant(title, abstract, [])
+    if species == "Unclear" or not (relevant or tracked):
+        return None
+    published = None
+    for field in ("published-online", "published", "published-print", "issued"):
+        parts = (item.get(field) or {}).get("date-parts") or []
+        if parts and len(parts[0]) >= 3:
+            try:
+                published = date(*parts[0][:3])
+                break
+            except (ValueError, TypeError):
+                continue
+    if published is None:
+        return None
+    return {
+        "pmid": "",
+        "external_id": "frontiers-" + hashlib.sha1(doi.encode("utf-8")).hexdigest()[:16],
+        "title": title,
+        "authors_text": ", ".join(names),
+        "affiliations": affiliations,
+        "universities": match_universities(affiliations),
+        "journal": "Frontiers in Veterinary Science",
+        "publication_date": published.isoformat(),
+        "sort_date": published.isoformat(),
+        "volume": str(item.get("volume") or ""),
+        "issue": str(item.get("issue") or ""),
+        "pages": str(item.get("page") or item.get("article-number") or ""),
+        "abstract": abstract,
+        "doi": doi,
+        "pmcid": "",
+        "pubmed_url": "",
+        "article_url": f"https://doi.org/{doi}",
+        "species": species,
+        "topics": classify_topics(f"{title} {abstract}"),
+        "selected_journal": relevant,
+        "matched_authors": tracked,
+        "article_in_press": False,
+        "publisher_formal": True,
+        "source_type": FRONTIERS_CROSSREF_SOURCE,
+    }
+
+
+def fetch_frontiers_crossref(run_time: datetime) -> list[dict]:
+    today = run_time.date()
+    start = today - timedelta(days=FRONTIERS_CROSSREF_LOOKBACK_DAYS)
+    params = {
+        "filter": (
+            f"issn:{FRONTIERS_CROSSREF_ISSN},type:journal-article,"
+            f"from-pub-date:{start.isoformat()},until-pub-date:{today.isoformat()}"
+        ),
+        "rows": 200,
+        "cursor": "*",
+    }
+    if NCBI_EMAIL:
+        params["mailto"] = NCBI_EMAIL
+    records, seen = [], set()
+    while True:
+        response = SESSION.get(CROSSREF_WORKS_URL, params=params, timeout=60)
+        response.raise_for_status()
+        message = response.json()["message"]
+        items = message["items"]
+        for item in items:
+            paper = parse_frontiers_crossref(item)
+            if paper is None or paper["doi"] in seen:
+                continue
+            if not start.isoformat() <= paper["sort_date"] <= today.isoformat():
+                continue
+            seen.add(paper["doi"])
+            records.append(paper)
+        cursor = message.get("next-cursor")
+        if len(items) < params["rows"] or not cursor:
+            break
+        params["cursor"] = cursor
+        time.sleep(0.1)
+    return records
+
+
+def merge_frontiers_crossref(
+    papers: list[dict], previous_papers: list[dict], records: list[dict],
+) -> tuple[int, int]:
+    fresh = {paper["doi"]: paper for paper in records}
+    carried = 0
+    for previous in previous_papers:
+        if previous.get("source_type") != FRONTIERS_CROSSREF_SOURCE:
+            continue
+        doi = normalize_doi(str(previous.get("doi") or ""))
+        if not doi:
+            continue
+        if doi in fresh:
+            fresh[doi] = merge_paper_records(fresh[doi], previous)
+        else:
+            fresh[doi] = dict(previous)
+            carried += 1
+    by_title = {}
+    for doi, paper in fresh.items():
+        title = normalize_title(str(paper.get("title") or ""))
+        if title:
+            by_title.setdefault(title, []).append(doi)
+    for paper in papers:
+        if not paper.get("pmid") or paper.get("doi"):
+            continue
+        if str(paper.get("journal") or "").casefold() not in {
+            "frontiers in veterinary science", "front vet sci"
+        }:
+            continue
+        matches = by_title.get(normalize_title(str(paper.get("title") or "")), [])
+        if len(matches) == 1:
+            paper["doi"] = matches[0]
+    existing_dois = {
+        normalize_doi(str(paper.get("doi") or "")) for paper in papers
+    }
+    added = sum(doi not in existing_dois for doi in fresh)
+    papers.extend(fresh.values())
+    return added, carried
+
+
 def main() -> None:
     run_time = datetime.now(timezone.utc)
     previous_papers = load_previous_papers()
@@ -1713,6 +1858,22 @@ def main() -> None:
             file=sys.stderr,
         )
 
+    frontiers_records = []
+    try:
+        frontiers_records = fetch_frontiers_crossref(run_time)
+    except Exception as error:
+        print(
+            f"경고: Frontiers Crossref 수집 실패: {error}",
+            file=sys.stderr,
+        )
+    frontiers_added, frontiers_carried = merge_frontiers_crossref(
+        papers, previous_papers, frontiers_records,
+    )
+    print(
+        f"Frontiers Crossref: 조회 {len(frontiers_records):,}개, "
+        f"PubMed 미수집 {frontiers_added:,}개, 기존 유지 {frontiers_carried:,}개"
+    )
+
     carried = carry_forward_unresolved_preproofs(papers, previous_papers)
     papers = deduplicate_papers(papers)
     transitions = apply_publication_transitions(
@@ -1735,7 +1896,7 @@ def main() -> None:
         "generated_at": run_time.isoformat(),
         "total": len(papers),
         "collection_tracking_version": COLLECTION_TRACKING_VERSION,
-        "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
+        "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
         "jvc_publication_tracking_version": JVC_PUBLICATION_TRACKING_VERSION,
         "formal_publication_highlight_days": (
             FORMAL_PUBLICATION_HIGHLIGHT_DAYS
