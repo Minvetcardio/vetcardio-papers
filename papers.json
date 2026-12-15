@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T12:14:59.742358+00:00",
-  "total": 4683,
+  "generated_at": "2026-12-15T00:52:10.984584+00:00",
+  "total": 4686,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
-  "filter_version": "major-journal-filter-jvc-doi-tracking-2026-09-22",
+  "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
   "formal_publication_highlight_days": 7,
   "tracked_journals": [
@@ -349,6 +349,143 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "",
+      "external_id": "frontiers-86f5d9d023e8e764",
+      "title": "Respiration-informed rPPG candidate selection for contactless heart-rate estimation in dogs: a feasibility study",
+      "authors_text": "Dae-Yeol Kim, Won Hong Kim, Young Hyun Jung",
+      "affiliations": [
+        "Department of Electrical, Electronic and Computer Engineering, University of Ulsan",
+        "Munmak Animal Hospital",
+        "Department of Physiology, College of Medicine, Soonchunhyang University",
+        "Institute for Molecular Metabolism Innovation, Soonchunhyang University"
+      ],
+      "universities": [],
+      "journal": "Frontiers in Veterinary Science",
+      "publication_date": "2026-12-11",
+      "sort_date": "2026-12-11",
+      "volume": "13",
+      "issue": "",
+      "pages": "1958728",
+      "abstract": "Introduction Contactless vital-sign monitoring may reduce handling-related stress in companion-animal medicine. However, camera-based remote photoplethysmography (rPPG) in dogs is complicated by fur, panting, and motion, which can attenuate pulse-related color changes and introduce non-cardiac periodic components. We propose a respiration-informed method for reference-free candidate selection among multiple rPPG signals, using respiration-linked modulation of instantaneous heart rate, motivated by respiratory sinus arrhythmia, as a physiological cue. Methods Seven approximately 1-min videos of six client-owned dogs recorded during clinical visits (one during recovery from anesthesia) were retrospectively analyzed. An on-screen patient monitor provided an electrocardiogram-derived clip-level reference heart rate for performance evaluation. DeepLabCut SuperAnimal keypoints defined six anatomical regions of interest, from which green-channel, G-R, and CHROM candidate signals were extracted. Spectral-peak heart rate was calculated for each candidate, while time-resolved instantaneous heart rate was used to quantify respiratory-band coupling with a keypoint-derived respiratory-motion proxy. Results A reference-informed upper-bound analysis yielded a mean absolute error (MAE) of 16.6 bpm. Highest-SNR selection yielded an MAE of 95.9 bpm, whereas respiration-informed selection reduced it to 56.2 bpm. Excluding candidates below 70 bpm before respiration-informed selection further reduced the MAE to 32.0 bpm. Highest-SNR selection and expected uniform selection after applying the same lower-bound criterion yielded MAEs of 70.5 and 60.6 bpm, respectively. The proposed method reduced the MAE by approximately 67% relative to highest-SNR selection. However, the absolute error remained at least 20 bpm in every clip, and the estimates were biased low (mean bias −24.8 bpm). Time-shifting the respiratory proxy increased the MAE to 35.6–85.7 bpm, whereas non-skin background patches reached coupling scores comparable to those of the selected candidates. Discussion These preliminary findings suggest that, among candidates from anatomical regions, respiratory-band coupling may provide candidate-selection information complementary to spectral SNR and a physiologically motivated lower-bound criterion.",
+      "doi": "10.3389/fvets.2026.1958728",
+      "pmcid": "",
+      "pubmed_url": "",
+      "article_url": "https://doi.org/10.3389/fvets.2026.1958728",
+      "species": "Canine",
+      "topics": [
+        "Arrhythmia"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "frontiers_crossref",
+      "tracking_key": "doi:10.3389/fvets.2026.1958728",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+    },
+    {
+      "pmid": "",
+      "external_id": "frontiers-1ff4eb78a2bd9dc1",
+      "title": "Quality of life assessment in dogs undergoing mitral transcatheter edge-to-edge repair with the V-clamp device",
+      "authors_text": "Hannah Melhorn, Kaitlin Abbott-Johnson, Emily Karlin, John Rush, Brianna Michelle Potter, Lisa Freeman, I-Jung Bernard Chi, Bruce Barton",
+      "affiliations": [
+        "Cummings School of Veterinary Medicine at Tufts University",
+        "Colorado State University James L. Voss Veterinary Teaching Hospital",
+        "Department of Population and Quantitative Health Sciences, UMass Chan Medical School"
+      ],
+      "universities": [
+        "Colorado State University",
+        "Tufts University"
+      ],
+      "journal": "Frontiers in Veterinary Science",
+      "publication_date": "2026-12-11",
+      "sort_date": "2026-12-11",
+      "volume": "13",
+      "issue": "",
+      "pages": "2005861",
+      "abstract": "Introduction Treatment options for dogs with myxomatous mitral valve disease (MMVD) have primarily been focused on medical management, but new surgical opportunities are available. Since dogs’ quality of life (QoL) is important to owners, the study objective was to determine cardiac health-related QoL in dogs up to 4 months after mitral transcatheter edge-to-edge repair (TEER) with the V-Clamp device. Animals, methods and materials Forty-seven dogs with advanced MMVD were prospectively enrolled over 2 years at two university teaching hospitals. The primary outcome was QoL, evaluated by a validated questionnaire, prior to, two-four weeks and two-four months following TEER. Secondary outcomes were respiratory rate, echocardiographic variables, cardiac medications, N-terminal pro-brain natriuretic peptide, high-sensitivity cardiac troponin I and serum biochemistry values. Results Quality of life significantly improved between baseline to two-four weeks and baseline to two-four months post-operatively (both p &lt; 0.001). Left ventricular internal dimension in diastole normalized to body weight and left atrium-to-aortic root ratio both decreased after surgery (both p &lt; 0.001). Resting respiratory rate decreased ( p &lt; 0.001) and serum potassium increased ( p &lt; 0.001). Five dogs died during the study period, with four being attributed to device-related complications; one dog was lost to follow up. Conclusion Cardiac health-related QoL, along with clinical and echocardiographic findings, were improved after TEER. These findings suggest a positive impact of mitral TEER on short-term QoL, which could be useful information to owners when deciding whether to pursue the procedure in dogs. Although the study was not designed to evaluate survival, the procedure does involve the risk for early mortality (11%).",
+      "doi": "10.3389/fvets.2026.2005861",
+      "pmcid": "",
+      "pubmed_url": "",
+      "article_url": "https://doi.org/10.3389/fvets.2026.2005861",
+      "species": "Canine",
+      "topics": [
+        "MMVD / Mitral Valve",
+        "Echocardiography",
+        "Intervention / Surgery",
+        "Biomarkers"
+      ],
+      "selected_journal": true,
+      "matched_authors": [
+        "Brianna M. Potter"
+      ],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "frontiers_crossref",
+      "tracking_key": "doi:10.3389/fvets.2026.2005861",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+    },
+    {
+      "pmid": "",
+      "external_id": "frontiers-cd980ea3b13306b6",
+      "title": "Case Report: SARS-CoV-2 omicron infection and severe cardiac comorbidity in a Trypanosoma cruzi-infected domestic cat and subsequent viral detection in a veterinary technician",
+      "authors_text": "Francisco C. Ferreira, Kendra Zelachowski, Wendy W. Tang, Tahmina Pervin, Deshna Shah, Benjamin W. Neuman, Rick Tarleton, Raquel R. Rech, Katia R. Groch, Gabriel L. Hamer, Ashley B. Saunders, Sarah A. Hamer",
+      "affiliations": [
+        "Department of Entomology, Texas A&M University",
+        "ANSES, INRAE, École Nationale Vétérinaire d’Alfort, BIPAR, Laboratoire de Santé Animale",
+        "Department of Veterinary Small Animal Clinical Sciences, Texas A&M University",
+        "Department of Biology, Texas A&M University",
+        "Department of Microbial Pathogenesis and Immunology, Texas A&M University",
+        "Center for Tropical and Emerging Global Diseases, University of Georgia",
+        "Department of Cellular Biology, University of Georgia",
+        "Department of Veterinary Pathobiology, Texas A&M University",
+        "Department of Veterinary Integrative Biosciences, Texas A&M University"
+      ],
+      "universities": [
+        "Texas A&M University",
+        "University of Georgia"
+      ],
+      "journal": "Frontiers in Veterinary Science",
+      "publication_date": "2026-12-01",
+      "sort_date": "2026-12-01",
+      "volume": "13",
+      "issue": "",
+      "pages": "1952642",
+      "abstract": "Companion animals are susceptible to SARS-CoV-2, but natural infections with late-Omicron lineages remain uncommon despite ongoing surveillance, and little is known about their health impact. We report a case of a domestic cat with pre-existing cardiac disease and persistently elevated cardiac troponin I that developed a relapse of respiratory distress during an episode of SARS-CoV-2 infection, resulting in owner-elected euthanasia. Virological analysis demonstrated the cat shed infectious virus. Postmortem analysis revealed fibrotic endomyocardial lesions in the ventricle and atria and secondary pulmonary edema along with interstitial pneumonia compatible with SARS-CoV-2-associated pneumonia. However, concurrent conditions precluded attribution of the cat’s clinical deterioration to SARS-CoV-2. Because a veterinary technician who handled the cat during the infectious period later tested positive for SARS-CoV-2, we evaluated the possibility of cat-to-human transmission. Genomic analysis recovered the two viruses as each other’s closest relatives within the Texas KP.3.1.1 Omicron clade. Their consensus genomes differed at only three positions and shared four substitutions relative to ancestral KP.3.1.1, compatible with, but not conclusive for direct transmission. Additionally, the cat had evidence of low-level Trypanosoma cruzi infection, agent of Chagas disease, supported by serology, antemortem blood deep-sampling PCR and postmortem cardiac tissue deep-sampling PCR. We report infectious KP.3.1.1 shedding by a cat alongside a temporally and genomically compatible infection in an exposed veterinary technician. Although directionality of transmission could not be resolved, we demonstrate the value of rapid, paired human-animal sampling, virus isolation and genomic analysis for identifying potential bidirectional transmission events at the human-companion animal interface.",
+      "doi": "10.3389/fvets.2026.1952642",
+      "pmcid": "",
+      "pubmed_url": "",
+      "article_url": "https://doi.org/10.3389/fvets.2026.1952642",
+      "species": "Feline",
+      "topics": [
+        "Biomarkers"
+      ],
+      "selected_journal": false,
+      "matched_authors": [
+        "Ashley B. Saunders"
+      ],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "frontiers_crossref",
+      "tracking_key": "doi:10.3389/fvets.2026.1952642",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+    },
+    {
       "pmid": "43180192",
       "title": "Barriers for Primary Veterinarians to Perform Culture and Susceptibility Test for Canine Superficial Pyoderma.",
       "authors_text": "Tatiana I Matos Ponce de León, Paul B Bloom, Rebecca Mount, Anthea E Schick, Kathy C Tater, Mark Rishniw",
@@ -533,9 +670,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-07T05:58:53.451792+00:00",
-      "citation_checked_at": "2026-12-14T12:14:59.742358+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-14T12:14:59.742358+00:00"
+      "citation_updated_at": "2026-12-14T12:14:59.742358+00:00",
+      "citation_checked_at": "2026-12-14T12:14:59.742358+00:00"
     },
     {
       "pmid": "43128470",
@@ -543,7 +680,9 @@
       "authors_text": "Carlotta Valente, Nicolò Mastromattei, Carlo Guglielmini, Helen Poser, Tommaso Banzato, David Chiavegato, Roberto Venturini, Barbara Contiero, Alessandro Zotti",
       "affiliations": [
         "Department of Animal Medicine, Production, and Health, University of Padua, Padua, Italy.",
-        "AniCura Clinica Veterinaria Arcella, Padua, Italy."
+        "AniCura Clinica Veterinaria Arcella, Padua, Italy.",
+        "Department of Animal Medicine, Production, and Health, University of Padua",
+        "AniCura Clinica Veterinaria Arcella"
       ],
       "universities": [],
       "journal": "Frontiers in veterinary science",
@@ -566,7 +705,8 @@
       "article_in_press": false,
       "publisher_formal": true,
       "source_type": "pubmed",
-      "article_url": "",
+      "article_url": "https://doi.org/10.3389/fvets.2026.1995426",
+      "external_id": "frontiers-5957afd90ec5f845",
       "tracking_key": "doi:10.3389/fvets.2026.1995426",
       "publication_status": "published",
       "recently_formally_published": false,
