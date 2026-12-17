@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:54:52.329251+00:00",
+  "generated_at": "2026-12-17T04:31:11.430331+00:00",
   "total": 4688,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
@@ -381,9 +381,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-16T10:54:52.329251+00:00",
-      "citation_checked_at": "2026-12-16T10:54:52.329251+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-16T10:54:52.329251+00:00"
+      "citation_updated_at": "2026-12-16T10:54:52.329251+00:00",
+      "citation_checked_at": "2026-12-16T10:54:52.329251+00:00"
     },
     {
       "pmid": "",
@@ -570,9 +570,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00"
     },
     {
       "pmid": "43180192",
