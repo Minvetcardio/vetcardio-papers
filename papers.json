@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:48:23.125300+00:00",
+  "generated_at": "2026-12-19T03:43:55.164097+00:00",
   "total": 4688,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
@@ -720,7 +720,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43144579",
@@ -769,9 +771,7 @@
       "authors_text": "Carlotta Valente, Nicolò Mastromattei, Carlo Guglielmini, Helen Poser, Tommaso Banzato, David Chiavegato, Roberto Venturini, Barbara Contiero, Alessandro Zotti",
       "affiliations": [
         "Department of Animal Medicine, Production, and Health, University of Padua, Padua, Italy.",
-        "AniCura Clinica Veterinaria Arcella, Padua, Italy.",
-        "Department of Animal Medicine, Production, and Health, University of Padua",
-        "AniCura Clinica Veterinaria Arcella"
+        "AniCura Clinica Veterinaria Arcella, Padua, Italy."
       ],
       "universities": [],
       "journal": "Frontiers in veterinary science",
@@ -794,15 +794,14 @@
       "article_in_press": false,
       "publisher_formal": true,
       "source_type": "pubmed",
-      "article_url": "https://doi.org/10.3389/fvets.2026.1995426",
-      "external_id": "frontiers-5957afd90ec5f845",
+      "article_url": "",
       "tracking_key": "doi:10.3389/fvets.2026.1995426",
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-03T23:33:11.415257+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43118299",
@@ -1008,8 +1007,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-27T06:31:10.570076+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "",
@@ -1051,8 +1050,8 @@
       "recently_formally_published": true,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43173051",
@@ -1115,8 +1114,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43080578",
@@ -1158,8 +1157,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43070051",
@@ -1274,8 +1273,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43054081",
@@ -1313,8 +1312,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43044240",
@@ -1614,8 +1613,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43131663",
@@ -1665,8 +1664,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43017042",
@@ -1703,8 +1702,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "42995609",
@@ -1960,8 +1959,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-04T04:40:47.321324+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "43085194",
@@ -2234,8 +2233,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "42944160",
@@ -2272,8 +2271,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-11T13:30:07.861767+00:00",
-      "citation_checked_at": "2026-12-11T13:30:07.861767+00:00"
+      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
+      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
     },
     {
       "pmid": "42921832",
