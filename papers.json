@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T03:49:43.228737+00:00",
-  "total": 4691,
+  "generated_at": "2026-12-22T05:24:05.047201+00:00",
+  "total": 4692,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -349,6 +349,43 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "43218039",
+      "title": "Body size and distinct ventricular blood flow characteristics in dogs.",
+      "authors_text": "Yuto Kusakari, Nozomi Idezawa, Yoko Fujii",
+      "affiliations": [
+        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa, 252-5201, Japan.",
+        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa, 252-5201, Japan. Electronic address: fujiiy@azabu-u.ac.jp."
+      ],
+      "universities": [],
+      "journal": "Veterinary journal (London, England : 1997)",
+      "publication_date": "2026-12-20",
+      "sort_date": "2026-12-20",
+      "volume": "",
+      "issue": "",
+      "pages": "107009",
+      "abstract": "Although indices of left ventricular function have been reported to vary with body size in dogs, whether body size is also associated with intraventricular flow dynamics remains poorly understood. Vector flow mapping (VFM) enables noninvasive visualization and quantification of intraventricular blood flow dynamics, including energy loss (EL), vorticity, kinetic energy (KE), energetic performance index (EPI), and vortex area-to-left ventricular area ratio (VAR). This study investigated the relationship between left ventricular longitudinal diameter (LVL), used as a surrogate measure of body size, and VFM-derived parameters in Poodles, which encompass a wide range of body sizes within a single breed. Forty-five Poodles without apparent cardiovascular disease were included (body weight range, 1.62-28.92kg). LVL was strongly correlated with body weight (ρ = 0.93, P < 0.001), confirming that it reflected body size. LVL was positively correlated with EPI (ρ = 0.63, P < 0.001) and VAR (ρ = 0.40, P = 0.006) and negatively correlated with diastolic EL (ρ = -0.31, P = 0.038) and diastolic vorticity (ρ = -0.72, P < 0.001). In multivariable analysis with LVL as the dependent variable, diastolic vorticity and EPI remained independently associated with LVL, whereas heart rate was not significantly associated. Smaller hearts were characterized by greater diastolic vorticity, a smaller VAR, and lower EPI. These findings suggest body size is associated with both intraventricular vortex characteristics and energetic performance in dogs.",
+      "doi": "10.1016/j.tvjl.2026.107009",
+      "pmcid": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43218039/",
+      "species": "Canine",
+      "topics": [
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": false,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.1016/j.tvjl.2026.107009",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00"
+    },
+    {
       "pmid": "",
       "external_id": "jvc-ea657f7fe3012ab4",
       "title": "Transvenous Occlusion of Patent Ductus Arteriosus in 0.89 kg and 1 kg Dogs Using the Amplatzer Piccolo Occluder",
@@ -378,15 +415,15 @@
       "early_online_date": "2026-12-19",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.004",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-21",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-21T03:49:43.228737+00:00",
-      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00"
+      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00",
+      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00"
     },
     {
       "pmid": "",
@@ -418,15 +455,15 @@
       "early_online_date": "2026-12-19",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.003",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-21",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-21T03:49:43.228737+00:00",
-      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00"
+      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00",
+      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00"
     },
     {
       "pmid": "",
@@ -584,9 +621,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "",
@@ -631,9 +668,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "43195030",
@@ -691,8 +728,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-15T00:52:10.984584+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "43180192",
@@ -726,9 +763,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-13T11:30:59.917211+00:00",
-      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00"
+      "citation_updated_at": "2026-12-21T03:49:43.228737+00:00",
+      "citation_checked_at": "2026-12-21T03:49:43.228737+00:00"
     },
     {
       "pmid": "43175789",
@@ -884,8 +921,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-07T05:58:53.451792+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-14T12:14:59.742358+00:00",
-      "citation_checked_at": "2026-12-14T12:14:59.742358+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "43128470",
@@ -1864,8 +1901,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-09T04:26:54.931789+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-14T12:14:59.742358+00:00",
-      "citation_checked_at": "2026-12-14T12:14:59.742358+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "43110904",
@@ -2431,8 +2468,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-26T03:00:25.402599+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-14T12:14:59.742358+00:00",
-      "citation_checked_at": "2026-12-14T12:14:59.742358+00:00"
+      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
     },
     {
       "pmid": "42908898",
