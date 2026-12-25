@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T04:44:57.348762+00:00",
-  "total": 4695,
+  "generated_at": "2026-12-25T04:29:20.047356+00:00",
+  "total": 4696,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -349,6 +349,45 @@
   "citation_source": "OpenAlex",
   "papers": [
     {
+      "pmid": "43237433",
+      "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+      "authors_text": "Sophie Goodrich, Fabio Sarcinella, Jessica Dean, Massimiliano Tursi",
+      "affiliations": [
+        "Department of Cardiology, Willows Veterinary Centre & Referral Service (part of Linnaeus Veterinary Limited, which is part of Mars Veterinary Health), Solihull B90 4NH, United Kingdom.",
+        "Sarah Smith Cardiology, Derby DE65 6JG, United Kingdom.",
+        "Department of Internal Medicine, Willows Veterinary Centre & Referral Service (part of Linnaeus Veterinary Limited, which is part of Mars Veterinary Health), Solihull B90 4NH, United Kingdom.",
+        "Department of Veterinary Science, University of Turin, 10095 Turin, Italy."
+      ],
+      "universities": [],
+      "journal": "Journal of veterinary internal medicine",
+      "publication_date": "2026-11",
+      "sort_date": "2026-11-02",
+      "volume": "40",
+      "issue": "6",
+      "pages": "",
+      "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+      "doi": "10.1093/jvimsj/aalag333",
+      "pmcid": "",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
+      "species": "Feline",
+      "topics": [
+        "MMVD / Mitral Valve",
+        "Cardiomyopathy",
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "",
+      "tracking_key": "doi:10.1093/jvimsj/aalag333",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-25T04:29:20.047356+00:00",
+      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+    },
+    {
       "pmid": "",
       "external_id": "frontiers-b2d30ad3541e790c",
       "title": "Echocardiographic findings and hematologic and metabolic predictors of left ventricular remodeling and subclinical dysfunction in dogs with hyperadrenocorticism",
@@ -414,15 +453,15 @@
       "early_online_date": "2026-12-22",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.007",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-24",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-24T04:44:57.348762+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00",
+      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00"
     },
     {
       "pmid": "",
@@ -1115,8 +1154,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-18T03:48:23.125300+00:00",
-      "citation_checked_at": "2026-12-18T03:48:23.125300+00:00"
+      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
+      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
     },
     {
       "pmid": "43118298",
@@ -1159,8 +1198,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-18T03:48:23.125300+00:00",
-      "citation_checked_at": "2026-12-18T03:48:23.125300+00:00"
+      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
+      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
     },
     {
       "pmid": "43113607",
@@ -1443,9 +1482,9 @@
       "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
       "publication_date": "2026-11-23",
       "sort_date": "2026-11-23",
-      "volume": "",
-      "issue": "",
-      "pages": "",
+      "volume": "36",
+      "issue": "6",
+      "pages": "918-921",
       "abstract": "OBJECTIVE: To describe the clinical presentation, management, and outcome of a dog with suspected pericardial effusion and cardiac tamponade that may have been released with chest compressions during CPR.\nCASE SUMMARY: A dog was presented to a primary care veterinarian for dyspnea. Thoracic radiographs showed a globoid cardiac silhouette and no pleural effusion. The dog was transferred immediately to a referral veterinary hospital and was unresponsive and pulseless on arrival. Chest compressions were commenced as part of CPR, and return of spontaneous circulation was achieved. Thoracic radiographs after return of spontaneous circultation showed a more normal-appearing cardiac silhouette and new pleural effusion. An echocardiogram showed a right auricular mass. The dog died at home approximately 48 h after initial presentation.\nNEW OR UNIQUE INFORMATION PROVIDED: This report describes the first known case of suspected incidental release of cardiac tamponade temporally associated with chest compressions in a dog.",
       "doi": "10.1111/vec.70182",
       "pmcid": "",
@@ -1458,7 +1497,7 @@
       "selected_journal": true,
       "matched_authors": [],
       "article_in_press": false,
-      "publisher_formal": false,
+      "publisher_formal": true,
       "source_type": "pubmed",
       "article_url": "",
       "tracking_key": "doi:10.1111/vec.70182",
@@ -1466,8 +1505,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-24T08:12:03.676225+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-18T03:48:23.125300+00:00",
-      "citation_checked_at": "2026-12-18T03:48:23.125300+00:00"
+      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
+      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
     },
     {
       "pmid": "43064105",
@@ -1625,8 +1664,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-18T05:45:49.058154+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-18T03:48:23.125300+00:00",
-      "citation_checked_at": "2026-12-18T03:48:23.125300+00:00"
+      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
+      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
     },
     {
       "pmid": "43031287",
@@ -2680,9 +2719,9 @@
       "journal": "Journal of veterinary emergency and critical care (San Antonio, Tex. : 2001)",
       "publication_date": "2026-10-15",
       "sort_date": "2026-10-15",
-      "volume": "",
-      "issue": "",
-      "pages": "",
+      "volume": "36",
+      "issue": "6",
+      "pages": "850-861",
       "abstract": "OBJECTIVE: To describe clinical effects, drug tolerability, and short-term outcomes of cats treated with pimobendan (PB) in conjunction with other therapies for acute congestive heart failure (CHF).\nDESIGN: Retrospective single-center study (2017 to 2022).\nSETTING: Academic teaching and referral hospital.\nANIMALS: Seventy-one cats with acute CHF treated with PB and furosemide. Treatment included dobutamine (DB) in 15 cases.\nMEASUREMENTS AND MAIN RESULTS: Physical examination results, laboratory results, and radiographic pulmonary infiltrate scoring were assessed in all cats at admission and 24 h later. Respiratory rate and radiographic pulmonary infiltrate scores decreased after 24 h of therapy (p < 0.0001 for both values). Anemia and hypochloremia were more common than azotemia, hyponatremia, and hypokalemia on Day 1. Serum chloride and potassium concentrations decreased, and serum creatinine concentration increased after therapy (p < 0.05), but none of these values was associated with prolonged hospitalization or reduced survival. Cats receiving PB exhibited few adverse clinical signs. Seven of 15 cats (47%) that received concurrent DB therapy were suspected of having adverse effects that responded to decreased dosage or discontinuation of the medication. There was no difference in survival to discharge (p = 0.17) or days of hospitalization (p = 0.78) between cats receiving DB therapy and those that did not. Overall survival to discharge was 76%, and 75% of cats discharged alive were discharged in ≤3 days.\nCONCLUSIONS: The short-term prognosis for cats treated for acute CHF was good, and PB therapy appeared to be well tolerated. Most cats showed clinical and radiographic improvement in the first 24 h of therapy and were hospitalized for ≤3 days. The addition of DB to therapy in some cats did not alter survival and was associated with adverse clinical signs in 7/15 cats (47%) treated with DB.",
       "doi": "10.1111/vec.70173",
       "pmcid": "",
@@ -2695,7 +2734,7 @@
       "selected_journal": true,
       "matched_authors": [],
       "article_in_press": false,
-      "publisher_formal": false,
+      "publisher_formal": true,
       "source_type": "pubmed",
       "article_url": "",
       "tracking_key": "doi:10.1111/vec.70173",
