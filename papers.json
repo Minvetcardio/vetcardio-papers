@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T04:29:20.047356+00:00",
-  "total": 4696,
+  "generated_at": "2026-12-26T04:27:07.979250+00:00",
+  "total": 4697,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -348,6 +348,46 @@
   ],
   "citation_source": "OpenAlex",
   "papers": [
+    {
+      "pmid": "",
+      "external_id": "jvc-1b959fd77050104e",
+      "title": "Effect of a commercially available oral curcumin supplementation in dogs receiving stable antiarrhythmic therapy for ventricular arrhythmias: a prospective, controlled crossover study",
+      "authors_text": "T. Gunasekaran, R.A. Sanders",
+      "affiliations": [],
+      "universities": [],
+      "journal": "Journal of Veterinary Cardiology",
+      "publication_date": "Article in Press · 2026-12-24",
+      "sort_date": "2026-12-24",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "abstract": "",
+      "doi": "10.1016/j.jvc.2026.12.008",
+      "pii": "S1760273426001451",
+      "pmcid": "",
+      "pubmed_url": "",
+      "article_url": "https://doi.org/10.1016/j.jvc.2026.12.008",
+      "species": "Canine",
+      "topics": [
+        "Arrhythmia"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": true,
+      "publisher_formal": false,
+      "early_online_date": "2026-12-24",
+      "source_type": "sciencedirect_rss",
+      "tracking_key": "doi:10.1016/j.jvc.2026.12.008",
+      "ever_article_in_press": true,
+      "first_seen_as_preproof_at": "2026-12-26",
+      "publication_status": "article_in_press",
+      "formally_published": false,
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00"
+    },
     {
       "pmid": "43237433",
       "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
@@ -1032,8 +1072,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-11T13:30:07.861767+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43144579",
@@ -1111,8 +1151,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-03T23:33:11.415257+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43118299",
@@ -1318,8 +1358,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-27T06:31:10.570076+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "",
@@ -1361,8 +1401,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43173051",
@@ -1424,9 +1464,9 @@
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_count": 1,
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43080578",
@@ -1467,9 +1507,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-11-26T06:40:22.095013+00:00",
-      "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_count": 1,
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43070051",
@@ -1584,8 +1624,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43054081",
@@ -1623,8 +1663,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-20T05:33:32.733941+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43044240",
@@ -1924,8 +1964,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43131663",
@@ -1975,8 +2015,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43017042",
@@ -2013,8 +2053,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-13T04:53:11.541579+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "42995609",
@@ -2270,8 +2310,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-04T04:40:47.321324+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43085194",
@@ -2543,9 +2583,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
-      "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_count": 1,
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "42944160",
@@ -2582,8 +2622,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-28T03:48:31.388977+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-19T03:43:55.164097+00:00",
-      "citation_checked_at": "2026-12-19T03:43:55.164097+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "42921832",
@@ -54517,17 +54557,14 @@
         "Brian A. Scansen",
         "Brianna M. Potter"
       ],
-      "article_in_press": true,
+      "article_in_press": false,
       "publisher_formal": false,
       "source_type": "pubmed",
-      "article_url": "https://www.sciencedirect.com/science/article/pii/S1760273426000020?dgcid=rss_sd_all",
-      "pii": "S1760273426000020",
-      "early_online_date": "2026-01-16",
+      "article_url": "",
       "tracking_key": "doi:10.1016/j.jvc.2026.01.003",
       "first_seen_as_preproof_at": "2026-09-22",
-      "ever_article_in_press": true,
-      "publication_status": "article_in_press",
-      "formally_published": false,
+      "early_online_date": "2026-01-16",
+      "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-07-21T05:10:47.931966+00:00",
       "citation_count": 0,
