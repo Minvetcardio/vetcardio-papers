@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:27:07.979250+00:00",
+  "generated_at": "2026-12-27T04:06:22.423706+00:00",
   "total": 4697,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
@@ -378,15 +378,15 @@
       "early_online_date": "2026-12-24",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.008",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-26",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-26T04:27:07.979250+00:00",
-      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00"
+      "citation_updated_at": "2026-12-26T04:27:07.979250+00:00",
+      "citation_checked_at": "2026-12-26T04:27:07.979250+00:00"
     },
     {
       "pmid": "43237433",
@@ -692,8 +692,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-20T03:30:04.460841+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-20T03:30:04.460841+00:00",
-      "citation_checked_at": "2026-12-20T03:30:04.460841+00:00"
+      "citation_updated_at": "2026-12-27T04:06:22.423706+00:00",
+      "citation_checked_at": "2026-12-27T04:06:22.423706+00:00"
     },
     {
       "pmid": "43192169",
@@ -995,8 +995,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-12T13:31:47.172573+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-20T03:30:04.460841+00:00",
-      "citation_checked_at": "2026-12-20T03:30:04.460841+00:00"
+      "citation_updated_at": "2026-12-27T04:06:22.423706+00:00",
+      "citation_checked_at": "2026-12-27T04:06:22.423706+00:00"
     },
     {
       "pmid": "43175777",
@@ -1034,8 +1034,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-12T13:31:47.172573+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-20T03:30:04.460841+00:00",
-      "citation_checked_at": "2026-12-20T03:30:04.460841+00:00"
+      "citation_updated_at": "2026-12-27T04:06:22.423706+00:00",
+      "citation_checked_at": "2026-12-27T04:06:22.423706+00:00"
     },
     {
       "pmid": "43167265",
