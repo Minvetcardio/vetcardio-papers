@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:36:07.130240+00:00",
+  "generated_at": "2026-12-29T05:47:36.943032+00:00",
   "total": 4697,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
@@ -407,7 +407,7 @@
       "pages": "",
       "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
       "doi": "10.1093/jvimsj/aalag333",
-      "pmcid": "",
+      "pmcid": "PMC13900091",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
       "species": "Feline",
       "topics": [
@@ -572,8 +572,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-22T05:24:05.047201+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "",
@@ -778,28 +778,30 @@
       "citation_updated_at": "2026-12-24T04:44:57.348762+00:00"
     },
     {
-      "pmid": "",
-      "external_id": "frontiers-86f5d9d023e8e764",
-      "title": "Respiration-informed rPPG candidate selection for contactless heart-rate estimation in dogs: a feasibility study",
+      "pmid": "43247244",
+      "title": "Respiration-informed rPPG candidate selection for contactless heart-rate estimation in dogs: a feasibility study.",
       "authors_text": "Dae-Yeol Kim, Won Hong Kim, Young Hyun Jung",
       "affiliations": [
+        "Department of Electrical, Electronic and Computer Engineering, University of Ulsan, Ulsan, Republic of Korea.",
+        "Munmak Animal Hospital, Wonju, Gangwon-do, Republic of Korea.",
+        "Department of Physiology, College of Medicine, Soonchunhyang University, Cheonan, Republic of Korea.",
+        "Institute for Molecular Metabolism Innovation, Soonchunhyang University, Asan, Republic of Korea.",
         "Department of Electrical, Electronic and Computer Engineering, University of Ulsan",
         "Munmak Animal Hospital",
         "Department of Physiology, College of Medicine, Soonchunhyang University",
         "Institute for Molecular Metabolism Innovation, Soonchunhyang University"
       ],
       "universities": [],
-      "journal": "Frontiers in Veterinary Science",
+      "journal": "Frontiers in veterinary science",
       "publication_date": "2026-12-11",
       "sort_date": "2026-12-11",
       "volume": "13",
       "issue": "",
       "pages": "1958728",
-      "abstract": "Introduction Contactless vital-sign monitoring may reduce handling-related stress in companion-animal medicine. However, camera-based remote photoplethysmography (rPPG) in dogs is complicated by fur, panting, and motion, which can attenuate pulse-related color changes and introduce non-cardiac periodic components. We propose a respiration-informed method for reference-free candidate selection among multiple rPPG signals, using respiration-linked modulation of instantaneous heart rate, motivated by respiratory sinus arrhythmia, as a physiological cue. Methods Seven approximately 1-min videos of six client-owned dogs recorded during clinical visits (one during recovery from anesthesia) were retrospectively analyzed. An on-screen patient monitor provided an electrocardiogram-derived clip-level reference heart rate for performance evaluation. DeepLabCut SuperAnimal keypoints defined six anatomical regions of interest, from which green-channel, G-R, and CHROM candidate signals were extracted. Spectral-peak heart rate was calculated for each candidate, while time-resolved instantaneous heart rate was used to quantify respiratory-band coupling with a keypoint-derived respiratory-motion proxy. Results A reference-informed upper-bound analysis yielded a mean absolute error (MAE) of 16.6 bpm. Highest-SNR selection yielded an MAE of 95.9 bpm, whereas respiration-informed selection reduced it to 56.2 bpm. Excluding candidates below 70 bpm before respiration-informed selection further reduced the MAE to 32.0 bpm. Highest-SNR selection and expected uniform selection after applying the same lower-bound criterion yielded MAEs of 70.5 and 60.6 bpm, respectively. The proposed method reduced the MAE by approximately 67% relative to highest-SNR selection. However, the absolute error remained at least 20 bpm in every clip, and the estimates were biased low (mean bias −24.8 bpm). Time-shifting the respiratory proxy increased the MAE to 35.6–85.7 bpm, whereas non-skin background patches reached coupling scores comparable to those of the selected candidates. Discussion These preliminary findings suggest that, among candidates from anatomical regions, respiratory-band coupling may provide candidate-selection information complementary to spectral SNR and a physiologically motivated lower-bound criterion.",
+      "abstract": "INTRODUCTION: Contactless vital-sign monitoring may reduce handling-related stress in companion-animal medicine. However, camera-based remote photoplethysmography (rPPG) in dogs is complicated by fur, panting, and motion, which can attenuate pulse-related color changes and introduce non-cardiac periodic components. We propose a respiration-informed method for reference-free candidate selection among multiple rPPG signals, using respiration-linked modulation of instantaneous heart rate, motivated by respiratory sinus arrhythmia, as a physiological cue.\nMETHODS: Seven approximately 1-min videos of six client-owned dogs recorded during clinical visits (one during recovery from anesthesia) were retrospectively analyzed. An on-screen patient monitor provided an electrocardiogram-derived clip-level reference heart rate for performance evaluation. DeepLabCut SuperAnimal keypoints defined six anatomical regions of interest, from which green-channel, G-R, and CHROM candidate signals were extracted. Spectral-peak heart rate was calculated for each candidate, while time-resolved instantaneous heart rate was used to quantify respiratory-band coupling with a keypoint-derived respiratory-motion proxy.\nRESULTS: A reference-informed upper-bound analysis yielded a mean absolute error (MAE) of 16.6 bpm. Highest-SNR selection yielded an MAE of 95.9 bpm, whereas respiration-informed selection reduced it to 56.2 bpm. Excluding candidates below 70 bpm before respiration-informed selection further reduced the MAE to 32.0 bpm. Highest-SNR selection and expected uniform selection after applying the same lower-bound criterion yielded MAEs of 70.5 and 60.6 bpm, respectively. The proposed method reduced the MAE by approximately 67% relative to highest-SNR selection. However, the absolute error remained at least 20 bpm in every clip, and the estimates were biased low (mean bias -24.8 bpm). Time-shifting the respiratory proxy increased the MAE to 35.6-85.7 bpm, whereas non-skin background patches reached coupling scores comparable to those of the selected candidates.\nDISCUSSION: These preliminary findings suggest that, among candidates from anatomical regions, respiratory-band coupling may provide candidate-selection information complementary to spectral SNR and a physiologically motivated lower-bound criterion.",
       "doi": "10.3389/fvets.2026.1958728",
-      "pmcid": "",
-      "pubmed_url": "",
-      "article_url": "https://doi.org/10.3389/fvets.2026.1958728",
+      "pmcid": "PMC13912280",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43247244/",
       "species": "Canine",
       "topics": [
         "Arrhythmia"
@@ -808,21 +810,25 @@
       "matched_authors": [],
       "article_in_press": false,
       "publisher_formal": true,
-      "source_type": "frontiers_crossref",
+      "source_type": "pubmed",
+      "article_url": "https://doi.org/10.3389/fvets.2026.1958728",
+      "external_id": "frontiers-86f5d9d023e8e764",
       "tracking_key": "doi:10.3389/fvets.2026.1958728",
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
-      "pmid": "",
-      "external_id": "frontiers-1ff4eb78a2bd9dc1",
-      "title": "Quality of life assessment in dogs undergoing mitral transcatheter edge-to-edge repair with the V-clamp device",
+      "pmid": "43246944",
+      "title": "Quality of life assessment in dogs undergoing mitral transcatheter edge-to-edge repair with the V-clamp device.",
       "authors_text": "Hannah Melhorn, Kaitlin Abbott-Johnson, Emily Karlin, John Rush, Brianna Michelle Potter, Lisa Freeman, I-Jung Bernard Chi, Bruce Barton",
       "affiliations": [
+        "Cummings School of Veterinary Medicine at Tufts University, North Grafton, MA, United States.",
+        "Colorado State University James L. Voss Veterinary Teaching Hospital, Fort Collins, CO, United States.",
+        "Department of Population and Quantitative Health Sciences, UMass Chan Medical School, Worcester, MA, United States.",
         "Cummings School of Veterinary Medicine at Tufts University",
         "Colorado State University James L. Voss Veterinary Teaching Hospital",
         "Department of Population and Quantitative Health Sciences, UMass Chan Medical School"
@@ -831,17 +837,16 @@
         "Colorado State University",
         "Tufts University"
       ],
-      "journal": "Frontiers in Veterinary Science",
+      "journal": "Frontiers in veterinary science",
       "publication_date": "2026-12-11",
       "sort_date": "2026-12-11",
       "volume": "13",
       "issue": "",
       "pages": "2005861",
-      "abstract": "Introduction Treatment options for dogs with myxomatous mitral valve disease (MMVD) have primarily been focused on medical management, but new surgical opportunities are available. Since dogs’ quality of life (QoL) is important to owners, the study objective was to determine cardiac health-related QoL in dogs up to 4 months after mitral transcatheter edge-to-edge repair (TEER) with the V-Clamp device. Animals, methods and materials Forty-seven dogs with advanced MMVD were prospectively enrolled over 2 years at two university teaching hospitals. The primary outcome was QoL, evaluated by a validated questionnaire, prior to, two-four weeks and two-four months following TEER. Secondary outcomes were respiratory rate, echocardiographic variables, cardiac medications, N-terminal pro-brain natriuretic peptide, high-sensitivity cardiac troponin I and serum biochemistry values. Results Quality of life significantly improved between baseline to two-four weeks and baseline to two-four months post-operatively (both p &lt; 0.001). Left ventricular internal dimension in diastole normalized to body weight and left atrium-to-aortic root ratio both decreased after surgery (both p &lt; 0.001). Resting respiratory rate decreased ( p &lt; 0.001) and serum potassium increased ( p &lt; 0.001). Five dogs died during the study period, with four being attributed to device-related complications; one dog was lost to follow up. Conclusion Cardiac health-related QoL, along with clinical and echocardiographic findings, were improved after TEER. These findings suggest a positive impact of mitral TEER on short-term QoL, which could be useful information to owners when deciding whether to pursue the procedure in dogs. Although the study was not designed to evaluate survival, the procedure does involve the risk for early mortality (11%).",
+      "abstract": "INTRODUCTION: Treatment options for dogs with myxomatous mitral valve disease (MMVD) have primarily been focused on medical management, but new surgical opportunities are available. Since dogs' quality of life (QoL) is important to owners, the study objective was to determine cardiac health-related QoL in dogs up to 4 months after mitral transcatheter edge-to-edge repair (TEER) with the V-Clamp device.\nANIMALS METHODS AND MATERIALS: Forty-seven dogs with advanced MMVD were prospectively enrolled over 2 years at two university teaching hospitals. The primary outcome was QoL, evaluated by a validated questionnaire, prior to, two-four weeks and two-four months following TEER. Secondary outcomes were respiratory rate, echocardiographic variables, cardiac medications, N-terminal pro-brain natriuretic peptide, high-sensitivity cardiac troponin I and serum biochemistry values.\nRESULTS: Quality of life significantly improved between baseline to two-four weeks and baseline to two-four months post-operatively (both p < 0.001). Left ventricular internal dimension in diastole normalized to body weight and left atrium-to-aortic root ratio both decreased after surgery (both p < 0.001). Resting respiratory rate decreased (p < 0.001) and serum potassium increased (p < 0.001). Five dogs died during the study period, with four being attributed to device-related complications; one dog was lost to follow up.\nCONCLUSION: Cardiac health-related QoL, along with clinical and echocardiographic findings, were improved after TEER. These findings suggest a positive impact of mitral TEER on short-term QoL, which could be useful information to owners when deciding whether to pursue the procedure in dogs. Although the study was not designed to evaluate survival, the procedure does involve the risk for early mortality (11%).",
       "doi": "10.3389/fvets.2026.2005861",
-      "pmcid": "",
-      "pubmed_url": "",
-      "article_url": "https://doi.org/10.3389/fvets.2026.2005861",
+      "pmcid": "PMC13911980",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43246944/",
       "species": "Canine",
       "topics": [
         "MMVD / Mitral Valve",
@@ -855,14 +860,16 @@
       ],
       "article_in_press": false,
       "publisher_formal": true,
-      "source_type": "frontiers_crossref",
+      "source_type": "pubmed",
+      "article_url": "https://doi.org/10.3389/fvets.2026.2005861",
+      "external_id": "frontiers-1ff4eb78a2bd9dc1",
       "tracking_key": "doi:10.3389/fvets.2026.2005861",
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "43195030",
@@ -920,8 +927,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-15T00:52:10.984584+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "43180192",
@@ -1113,8 +1120,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-07T05:58:53.451792+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "43128470",
@@ -1527,7 +1534,7 @@
       "pages": "918-921",
       "abstract": "OBJECTIVE: To describe the clinical presentation, management, and outcome of a dog with suspected pericardial effusion and cardiac tamponade that may have been released with chest compressions during CPR.\nCASE SUMMARY: A dog was presented to a primary care veterinarian for dyspnea. Thoracic radiographs showed a globoid cardiac silhouette and no pleural effusion. The dog was transferred immediately to a referral veterinary hospital and was unresponsive and pulseless on arrival. Chest compressions were commenced as part of CPR, and return of spontaneous circulation was achieved. Thoracic radiographs after return of spontaneous circultation showed a more normal-appearing cardiac silhouette and new pleural effusion. An echocardiogram showed a right auricular mass. The dog died at home approximately 48 h after initial presentation.\nNEW OR UNIQUE INFORMATION PROVIDED: This report describes the first known case of suspected incidental release of cardiac tamponade temporally associated with chest compressions in a dog.",
       "doi": "10.1111/vec.70182",
-      "pmcid": "",
+      "pmcid": "PMC13900138",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43070051/",
       "species": "Canine",
       "topics": [
@@ -2093,8 +2100,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-09T04:26:54.931789+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "43110904",
@@ -2660,8 +2667,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-10-26T03:00:25.402599+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-22T05:24:05.047201+00:00",
-      "citation_checked_at": "2026-12-22T05:24:05.047201+00:00"
+      "citation_updated_at": "2026-12-29T05:47:36.943032+00:00",
+      "citation_checked_at": "2026-12-29T05:47:36.943032+00:00"
     },
     {
       "pmid": "42908898",
