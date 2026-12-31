@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:48:26.729520+00:00",
+  "generated_at": "2026-12-31T04:52:57.372090+00:00",
   "total": 4701,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
@@ -378,8 +378,8 @@
       "early_online_date": "2026-12-29",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.010",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-30",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
@@ -416,15 +416,15 @@
       "early_online_date": "2026-12-28",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.011",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-30",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-30T04:48:26.729520+00:00",
-      "citation_checked_at": "2026-12-30T04:48:26.729520+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-30T04:48:26.729520+00:00"
+      "citation_updated_at": "2026-12-30T04:48:26.729520+00:00",
+      "citation_checked_at": "2026-12-30T04:48:26.729520+00:00"
     },
     {
       "pmid": "",
@@ -456,15 +456,15 @@
       "early_online_date": "2026-12-28",
       "source_type": "sciencedirect_rss",
       "tracking_key": "doi:10.1016/j.jvc.2026.12.009",
-      "ever_article_in_press": true,
       "first_seen_as_preproof_at": "2026-12-30",
+      "ever_article_in_press": true,
       "publication_status": "article_in_press",
       "formally_published": false,
       "recently_formally_published": false,
       "first_collected_at": "2026-12-30T04:48:26.729520+00:00",
-      "citation_checked_at": "2026-12-30T04:48:26.729520+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-30T04:48:26.729520+00:00"
+      "citation_updated_at": "2026-12-30T04:48:26.729520+00:00",
+      "citation_checked_at": "2026-12-30T04:48:26.729520+00:00"
     },
     {
       "pmid": "43252996",
@@ -483,7 +483,7 @@
       "pages": "",
       "abstract": "BACKGROUND: Continuous physiologic monitoring is essential in intensive care, but evidence supporting the performance of wireless wearable devices in dogs with naturally occurring cardiac disease remains limited.\nHYPOTHESIS/OBJECTIVES: To validate the accuracy and agreement of a wireless wearable device for continuous monitoring of heart rate (HR), respiratory rate (RR), body temperature, and electrocardiographic (ECG) parameters in dogs admitted to the intensive care unit (ICU).\nANIMALS: Twenty client-owned dogs admitted to a veterinary teaching hospital ICU, including 6 with naturally occurring cardiac disease.\nMETHODS: In this prospective observational study, dogs underwent continuous wearable monitoring for 3 hours, with paired reference measurements obtained at 2 predefined time points. Agreement was assessed using intraclass correlation coefficients (ICCs), Bland-Altman analysis, and Cohen's kappa.\nRESULTS: The wearable device demonstrated excellent agreement with reference methods for HR (ICC = 0.987; 95% CI, 0.975-0.993) and RR (ICC = 0.952; 95% CI, 0.911-0.974), with mean biases of 1.8 bpm and -0.40 breaths/min, respectively. Estimated core temperature differed from rectal temperature by a mean bias of 0.43 °C, whereas infrared forehead thermometry underestimated rectal temperature (mean bias, -5.76 °C). ECG rhythm interpretation showed almost perfect agreement with standard ECG (Cohen's κ = 0.929), with complete concordance for all abnormal rhythms observed.\nCONCLUSIONS AND CLINICAL IMPORTANCE: The wireless wearable monitoring device provided clinically acceptable monitoring of HR, RR, body temperature, and ECG rhythm in ICU dogs, supporting its use for intensive care, perioperative surveillance, and arrhythmia screening.",
       "doi": "10.1093/jvimsj/aalag311",
-      "pmcid": "",
+      "pmcid": "PMC13918344",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43252996/",
       "species": "Canine",
       "topics": [
@@ -614,7 +614,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-24T04:44:57.348762+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "",
@@ -654,8 +656,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-24T04:44:57.348762+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00",
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "",
@@ -885,8 +887,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-16T10:54:52.329251+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00",
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "",
@@ -929,9 +931,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-16T10:54:52.329251+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00",
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "43247244",
@@ -1439,8 +1441,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-01T14:02:09.277929+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-24T04:44:57.348762+00:00",
-      "citation_checked_at": "2026-12-24T04:44:57.348762+00:00"
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00",
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "43104920",
