@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T04:52:57.372090+00:00",
-  "total": 4701,
+  "generated_at": "2027-01-01T05:12:25.676996+00:00",
+  "total": 4702,
   "collection_tracking_version": "2026-10-09-first-collected-v1",
   "filter_version": "major-journal-filter-jvc-frontiers-crossref-2026-12-15",
   "jvc_publication_tracking_version": "2026-09-22-doi-transition-v1",
@@ -350,6 +350,46 @@
   "papers": [
     {
       "pmid": "",
+      "external_id": "frontiers-6e90797d8005b428",
+      "title": "Right atrial function assessed by speckle tracking echocardiography in dogs with myxomatous mitral valve disease",
+      "authors_text": "Tomoya Morita, Kensuke Nakamura, Tatsuyuki Osuga, Sei Kawamoto, Mitsuyoshi Takiguchi",
+      "affiliations": [
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Clinical Sciences, Graduate School of Veterinary Medicine, Hokkaido University",
+        "Laboratory of Veterinary Small Animal Internal Medicine, Cooperative Department of Veterinary Medicine, Faculty of Veterinary Medicine, Iwate University",
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Sciences, Faculty of Agriculture, University of Miyazaki"
+      ],
+      "universities": [],
+      "journal": "Frontiers in Veterinary Science",
+      "publication_date": "2026-12-31",
+      "sort_date": "2026-12-31",
+      "volume": "13",
+      "issue": "",
+      "pages": "2042693",
+      "abstract": "Right atrial (RA) dysfunction is associated with clinical deterioration in human heart failure, but RA function in dogs with myxomatous mitral valve disease (MMVD) has not been fully characterized. In this prospective cross-sectional study, 71 client-owned dogs with MMVD were evaluated using speckle tracking echocardiography to assess RA reservoir, conduit, and booster pump function. RA phasic strain indices did not differ significantly among American College of Veterinary Internal Medicine stages, whereas RA booster pump strain was lower in dogs with pulmonary hypertension. Six dogs had right-sided congestive heart failure (RHF), and all three RA phasic strain indices were lower in dogs with RHF than in those without RHF. In an exploratory receiver operating characteristic analysis, RA reservoir strain had an area under the curve of 0.99 (95% confidence interval, 0.98–1.00) for distinguishing dogs with RHF. These findings suggest associations between RA functional impairment, pulmonary hypertension, and RHF in dogs with MMVD. Because only six dogs had RHF, the discrimination estimates are preliminary and require validation in larger independent prospective cohorts.",
+      "doi": "10.3389/fvets.2026.2042693",
+      "pmcid": "",
+      "pubmed_url": "",
+      "article_url": "https://doi.org/10.3389/fvets.2026.2042693",
+      "species": "Canine",
+      "topics": [
+        "MMVD / Mitral Valve",
+        "Pulmonary Hypertension",
+        "Heart Failure",
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "frontiers_crossref",
+      "tracking_key": "doi:10.3389/fvets.2026.2042693",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00"
+    },
+    {
+      "pmid": "",
       "external_id": "jvc-3ec863137d1368e1",
       "title": "Initial ambulatory electrocardiography monitoring in a referral population of dogs: indications and rhythm diagnoses.",
       "authors_text": "F.M. Edgerton, G.J. Culshaw, S.-A. Dickson, D.J. Shaw, Y. Martinez Pereira, R.R. Blake",
@@ -579,7 +619,9 @@
       "publication_status": "published",
       "recently_formally_published": false,
       "first_collected_at": "2026-12-25T04:29:20.047356+00:00",
-      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2027-01-01T05:12:25.676996+00:00"
     },
     {
       "pmid": "",
@@ -854,6 +896,56 @@
       "citation_checked_at": "2026-12-27T04:06:22.423706+00:00"
     },
     {
+      "pmid": "43260008",
+      "title": "Biventricular myocardial mechanics during acute and chronic right ventricular pressure overload in canine pulmonary artery banding models: an exploratory study.",
+      "authors_text": "Sho Fukuzumi, Tomoki Motegi, Yuka Takizawa, Ryou Tanaka",
+      "affiliations": [
+        "Laboratory of Veterinary Teaching Hospital, Tokyo University of Agriculture and Technology, Tokyo, Japan.",
+        "Borderless Alliance for Cardiovascular Surgery, Saitama, Japan.",
+        "VetSea HeaRt, Saitama, Japan.",
+        "Department of Veterinary Clinical Genetics and Information, Tokyo University of Agriculture and Technology, Tokyo, Japan.",
+        "Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia, Athens, GA, United States.",
+        "Laboratory of Veterinary Teaching Hospital, Tokyo University of Agriculture and Technology",
+        "Borderless Alliance for Cardiovascular Surgery",
+        "VetSea HeaRt",
+        "Department of Veterinary Clinical Genetics and Information, Tokyo University of Agriculture and Technology",
+        "Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia"
+      ],
+      "universities": [
+        "University of Georgia"
+      ],
+      "journal": "Frontiers in veterinary science",
+      "publication_date": "2026-12-16",
+      "sort_date": "2026-12-16",
+      "volume": "13",
+      "issue": "",
+      "pages": "1941685",
+      "abstract": "BACKGROUND: Right ventricular (RV) function is clinically important in RV pressure-overload disorders such as pulmonic stenosis (PS) and pulmonary hypertension. Right ventricular free-wall global longitudinal strain (RVFW-GLS), derived from two-dimensional speckle-tracking echocardiography (2D-STE), quantifies myocardial deformation, but its interpretation requires consideration of loading conditions.\nOBJECTIVES: This exploratory study evaluated biventricular myocardial mechanics during acute and chronic pulmonary artery banding (PAB)-induced RV pressure overload in dogs by integrating Doppler velocity across the banding site (PS velocity), directly measured RV pressure (RVP), RVP-derived dP/dt, and 2D-STE variables.\nANIMALS: Seven healthy Beagle dogs (five females and two males) underwent acute PAB; four of these same dogs completed the 3-month chronic follow-up.\nMETHODS: In the acute model, stepwise PAB was performed to target peak RVP values of approximately 40, 50, and 60 mmHg. In the chronic model, PAB was maintained for 3 months. PS velocity, RVP, dP/dt max and min, standard echocardiographic variables, RVFW-GLS, and left ventricular (LV) twist were assessed.\nRESULTS: In the acute model, PS velocity was positively associated with peak RVP in the pooled measurements (r = 0.925, p = 2.1 × 10-9). dP/dt max increased across loading stages (p = 1.14 × 10-4), whereas RVFW-GLS showed a nonsignificant numerical reduction in absolute magnitude (p = 0.544) and was not significantly associated with dP/dt max (r = 0.247, p = 0.280). LV internal diameter in diastole (LVIDd) decreased (p = 5.33 × 10-3), and RV end-diastolic diameter (RVDd) increased (p = 7.82 × 10-3). LV twist changed numerically across loading stages without a significant overall stage effect (p = 0.169). In the chronic model, achieved afterload and changes in dP/dt max and RVFW-GLS differed among dogs; LV twist decreased in three of four dogs. In pooled repeated measurements from four dogs, RV fractional area change showed a descriptive positive association with dP/dt max (rs = 0.976).\nCONCLUSIONS AND CLINICAL IMPORTANCE: Stepwise acute PAB increased the rate of RV pressure rise and altered both ventricular dimensions, while RVFW-GLS and LV twist showed numerical changes. These exploratory observations suggest that RVFW-GLS may be informative when interpreted alongside afterload and complementary functional indices. The accompanying LV findings describe the biventricular response, but the small sample limits generalization to clinical disease.",
+      "doi": "10.3389/fvets.2026.1941685",
+      "pmcid": "PMC13919976",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43260008/",
+      "species": "Canine",
+      "topics": [
+        "Pulmonary Hypertension",
+        "Congenital Heart Disease",
+        "Echocardiography"
+      ],
+      "selected_journal": true,
+      "matched_authors": [],
+      "article_in_press": false,
+      "publisher_formal": true,
+      "source_type": "pubmed",
+      "article_url": "https://doi.org/10.3389/fvets.2026.1941685",
+      "external_id": "frontiers-8919f65afebbdbed",
+      "tracking_key": "doi:10.3389/fvets.2026.1941685",
+      "publication_status": "published",
+      "recently_formally_published": false,
+      "first_collected_at": "2026-12-16T10:54:52.329251+00:00",
+      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00",
+      "citation_count": 0,
+      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00"
+    },
+    {
       "pmid": "43192169",
       "title": "Small-profile implantable loop recorder captured electrocardiogram abnormalities that remained undetected with 6-lead electrocardiography or telemetry in cats with collapse or syncope.",
       "authors_text": "Alex Serna, Sonja Tjostheim",
@@ -889,51 +981,6 @@
       "citation_count": 0,
       "citation_updated_at": "2026-12-31T04:52:57.372090+00:00",
       "citation_checked_at": "2026-12-31T04:52:57.372090+00:00"
-    },
-    {
-      "pmid": "",
-      "external_id": "frontiers-8919f65afebbdbed",
-      "title": "Biventricular myocardial mechanics during acute and chronic right ventricular pressure overload in canine pulmonary artery banding models: an exploratory study",
-      "authors_text": "Sho Fukuzumi, Tomoki Motegi, Yuka Takizawa, Ryou Tanaka",
-      "affiliations": [
-        "Laboratory of Veterinary Teaching Hospital, Tokyo University of Agriculture and Technology",
-        "Borderless Alliance for Cardiovascular Surgery",
-        "VetSea HeaRt",
-        "Department of Veterinary Clinical Genetics and Information, Tokyo University of Agriculture and Technology",
-        "Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia"
-      ],
-      "universities": [
-        "University of Georgia"
-      ],
-      "journal": "Frontiers in Veterinary Science",
-      "publication_date": "2026-12-16",
-      "sort_date": "2026-12-16",
-      "volume": "13",
-      "issue": "",
-      "pages": "1941685",
-      "abstract": "Background Right ventricular (RV) function is clinically important in RV pressure-overload disorders such as pulmonic stenosis (PS) and pulmonary hypertension. Right ventricular free-wall global longitudinal strain (RVFW-GLS), derived from two-dimensional speckle-tracking echocardiography (2D-STE), quantifies myocardial deformation, but its interpretation requires consideration of loading conditions. Objectives This exploratory study evaluated biventricular myocardial mechanics during acute and chronic pulmonary artery banding (PAB)-induced RV pressure overload in dogs by integrating Doppler velocity across the banding site (PS velocity), directly measured RV pressure (RVP), RVP-derived dP/dt, and 2D-STE variables. Animals Seven healthy Beagle dogs (five females and two males) underwent acute PAB; four of these same dogs completed the 3-month chronic follow-up. Methods In the acute model, stepwise PAB was performed to target peak RVP values of approximately 40, 50, and 60 mmHg. In the chronic model, PAB was maintained for 3 months. PS velocity, RVP, dP/dt max and min, standard echocardiographic variables, RVFW-GLS, and left ventricular (LV) twist were assessed. Results In the acute model, PS velocity was positively associated with peak RVP in the pooled measurements ( r = 0.925, p = 2.1 × 10 −9 ). dP/dt max increased across loading stages ( p = 1.14 × 10 −4 ), whereas RVFW-GLS showed a nonsignificant numerical reduction in absolute magnitude ( p = 0.544) and was not significantly associated with dP/dt max ( r = 0.247, p = 0.280). LV internal diameter in diastole (LVIDd) decreased ( p = 5.33 × 10 −3 ), and RV end-diastolic diameter (RVDd) increased ( p = 7.82 × 10 −3 ). LV twist changed numerically across loading stages without a significant overall stage effect ( p = 0.169). In the chronic model, achieved afterload and changes in dP/dt max and RVFW-GLS differed among dogs; LV twist decreased in three of four dogs. In pooled repeated measurements from four dogs, RV fractional area change showed a descriptive positive association with dP/dt max (rs = 0.976). Conclusions and clinical importance Stepwise acute PAB increased the rate of RV pressure rise and altered both ventricular dimensions, while RVFW-GLS and LV twist showed numerical changes. These exploratory observations suggest that RVFW-GLS may be informative when interpreted alongside afterload and complementary functional indices. The accompanying LV findings describe the biventricular response, but the small sample limits generalization to clinical disease.",
-      "doi": "10.3389/fvets.2026.1941685",
-      "pmcid": "",
-      "pubmed_url": "",
-      "article_url": "https://doi.org/10.3389/fvets.2026.1941685",
-      "species": "Canine",
-      "topics": [
-        "Pulmonary Hypertension",
-        "Congenital Heart Disease",
-        "Echocardiography"
-      ],
-      "selected_journal": true,
-      "matched_authors": [],
-      "article_in_press": false,
-      "publisher_formal": true,
-      "source_type": "frontiers_crossref",
-      "tracking_key": "doi:10.3389/fvets.2026.1941685",
-      "publication_status": "published",
-      "recently_formally_published": false,
-      "first_collected_at": "2026-12-16T10:54:52.329251+00:00",
-      "citation_checked_at": "2026-12-31T04:52:57.372090+00:00",
-      "citation_count": 0,
-      "citation_updated_at": "2026-12-31T04:52:57.372090+00:00"
     },
     {
       "pmid": "43247244",
@@ -1042,16 +1089,7 @@
         "Center for Tropical and Emerging Global Diseases, University of Georgia, Athens, GA, United States.",
         "Department of Cellular Biology, University of Georgia, Athens, GA, United States.",
         "Department of Veterinary Pathobiology, Texas A&M University, College Station, TX, United States.",
-        "Department of Veterinary Integrative Biosciences, Texas A&M University, College Station, TX, United States.",
-        "Department of Entomology, Texas A&M University",
-        "ANSES, INRAE, École Nationale Vétérinaire d’Alfort, BIPAR, Laboratoire de Santé Animale",
-        "Department of Veterinary Small Animal Clinical Sciences, Texas A&M University",
-        "Department of Biology, Texas A&M University",
-        "Department of Microbial Pathogenesis and Immunology, Texas A&M University",
-        "Center for Tropical and Emerging Global Diseases, University of Georgia",
-        "Department of Cellular Biology, University of Georgia",
-        "Department of Veterinary Pathobiology, Texas A&M University",
-        "Department of Veterinary Integrative Biosciences, Texas A&M University"
+        "Department of Veterinary Integrative Biosciences, Texas A&M University, College Station, TX, United States."
       ],
       "universities": [
         "Texas A&M University",
@@ -1078,8 +1116,7 @@
       "article_in_press": false,
       "publisher_formal": true,
       "source_type": "pubmed",
-      "article_url": "https://doi.org/10.3389/fvets.2026.1952642",
-      "external_id": "frontiers-cd980ea3b13306b6",
+      "article_url": "",
       "tracking_key": "doi:10.3389/fvets.2026.1952642",
       "publication_status": "published",
       "recently_formally_published": false,
@@ -1359,8 +1396,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
-      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+      "citation_updated_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00"
     },
     {
       "pmid": "43118298",
@@ -1403,8 +1440,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-12-02T19:55:29.155125+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
-      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+      "citation_updated_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00"
     },
     {
       "pmid": "43113607",
@@ -1710,8 +1747,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-24T08:12:03.676225+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
-      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+      "citation_updated_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00"
     },
     {
       "pmid": "43064105",
@@ -1869,8 +1906,8 @@
       "recently_formally_published": false,
       "first_collected_at": "2026-11-18T05:45:49.058154+00:00",
       "citation_count": 0,
-      "citation_updated_at": "2026-12-25T04:29:20.047356+00:00",
-      "citation_checked_at": "2026-12-25T04:29:20.047356+00:00"
+      "citation_updated_at": "2027-01-01T05:12:25.676996+00:00",
+      "citation_checked_at": "2027-01-01T05:12:25.676996+00:00"
     },
     {
       "pmid": "43031287",
